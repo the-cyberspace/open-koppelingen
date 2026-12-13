@@ -6,7 +6,7 @@ is gestart door een Home Assistant-gebruiker en staat open voor iedereen die wil
 
 ## Meedoen
 
-- Lees de [bijdragerichtlijnen](https://github.com/the-cyberspace/open-koppelingen/blob/main/CONTRIBUTING.md)
+- Lees de [bijdragerichtlijnen](https://github.com/the-cyberspace/open-koppelingen/blob/main/CONTRIBUTING.nl.md)
   en de [gedragscode](https://github.com/the-cyberspace/open-koppelingen/blob/main/CODE_OF_CONDUCT.md).
 - Stel een organisatie voor, meld een reactie, of verbeter tekst en voorbeelden via een
   [issue](https://github.com/the-cyberspace/open-koppelingen/issues/new/choose) of pull request.

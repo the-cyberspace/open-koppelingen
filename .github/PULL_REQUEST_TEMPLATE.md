@@ -1,13 +1,13 @@
 <!-- markdownlint-disable-file MD041 -->
-## Wat en waarom
+## What and why
 
-<!-- Korte beschrijving van de wijziging en de reden. -->
+<!-- Short description of the change and the reason. English or Dutch is fine. / Nederlands mag ook. -->
 
-## Controle
+## Checklist
 
-- [ ] Elke nieuwe bewering heeft een link naar een officiële bron
-- [ ] Geen persoonsgegevens (namen van medewerkers, e-mailadressen, klantnummers)
-- [ ] Toon is positief en feitelijk
-- [ ] Bij een gewijzigde OpenAPI-specificatie: `python tools/openapi_naar_json.py` gedraaid
-- [ ] `CHANGELOG.md` bijgewerkt (indien relevant)
-- [ ] CI is groen
+- [ ] Every new claim links to an official source
+- [ ] No personal data (names of staff, email addresses, customer numbers)
+- [ ] The tone is positive and factual
+- [ ] For a changed OpenAPI specification: ran `python tools/openapi_naar_json.py`
+- [ ] `CHANGELOG.md` updated (if relevant)
+- [ ] CI is green

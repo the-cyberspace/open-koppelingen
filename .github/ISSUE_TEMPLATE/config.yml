@@ -1,8 +1,8 @@
 blank_issues_enabled: true
 contact_links:
-  - name: Website / documentatie
+  - name: Website / documentation (Dutch, with English core pages)
     url: https://the-cyberspace.github.io/open-koppelingen/
-    about: Lees eerst de voorstellen, de handreiking en de burgerkit.
-  - name: Beveiligingsprobleem melden (privé)
+    about: Please read the proposals, the API guidelines and the citizen kit first. / Lees eerst de voorstellen, de handreiking en de burgerkit.
+  - name: Report a security problem (private)
     url: https://github.com/the-cyberspace/open-koppelingen/security/advisories/new
-    about: Meld kwetsbaarheden privé, niet in een openbaar issue.
+    about: Report vulnerabilities privately, not in a public issue. / Meld kwetsbaarheden privé, niet in een openbaar issue.

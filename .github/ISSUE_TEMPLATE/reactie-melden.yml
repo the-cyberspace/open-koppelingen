@@ -1,22 +1,24 @@
-name: Reactie melden / Report a response
-description: Deel (samengevat) de reactie van een organisatie op een verzoek om een open koppeling.
-title: "[Reactie] "
-labels: ["reactie"]
+name: Report a response / Reactie melden
+description: Share (a summary of) an organisation's response to a request for an open API. / Deel (samengevat) de reactie van een organisatie.
+title: "[Response] "
+labels: ["response"]
 body:
   - type: markdown
     attributes:
       value: |
-        Vat de reactie samen in je eigen woorden. **Geen** namen van medewerkers, e-mailadressen, klantnummers of volledige e-mails.
+        Summarise the response in your own words. **No** names of staff, email addresses, customer numbers or full emails. English or Dutch is fine.
+
+        *Vat de reactie samen in je eigen woorden. **Geen** namen van medewerkers, e-mailadressen, klantnummers of volledige e-mails.*
   - type: input
     id: organisatie
     attributes:
-      label: Organisatie
+      label: Organisation / Organisatie
     validations:
       required: true
   - type: input
     id: datum
     attributes:
-      label: Datum van de reactie
+      label: Date of the response / Datum van de reactie
       placeholder: "2027-01-10"
     validations:
       required: true
@@ -25,28 +27,28 @@ body:
     attributes:
       label: Status
       options:
-        - Ontvangst bevestigd
-        - In behandeling
-        - Positief / gepland
-        - Beschikbaar
-        - Afgewezen (voorlopig)
+        - Receipt confirmed / Ontvangst bevestigd
+        - Under consideration / In behandeling
+        - Positive or planned / Positief of gepland
+        - Available / Beschikbaar
+        - Declined (for now) / Afgewezen (voorlopig)
     validations:
       required: true
   - type: textarea
     id: samenvatting
     attributes:
-      label: Samenvatting van de reactie
+      label: Summary of the response / Samenvatting van de reactie
     validations:
       required: true
   - type: input
     id: link
     attributes:
-      label: Openbare link (optioneel)
-      description: Bijvoorbeeld een aangekondigd ontwikkelaarsportaal.
+      label: Public link (optional) / Openbare link (optioneel)
+      description: For example an announced developer portal. / Bijvoorbeeld een aangekondigd ontwikkelaarsportaal.
   - type: checkboxes
     id: privacy
     attributes:
       label: Privacy
       options:
-        - label: Ik heb geen persoonsgegevens opgenomen en citeer geen volledige e-mails.
+        - label: I did not include personal data and do not quote full emails. / Ik heb geen persoonsgegevens opgenomen en citeer geen volledige e-mails.
           required: true

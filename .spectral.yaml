@@ -1,2 +1,2 @@
-# Spectral: standaardregels voor OpenAPI
+# Spectral: default rules for OpenAPI
 extends: ["spectral:oas"]

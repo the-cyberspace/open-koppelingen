@@ -1,107 +1,103 @@
 # Open koppelingen
 
-**Open API's voor een slim en open thuis.** *Open APIs for the open smart home.*
+**Open APIs for the open smart home.**
+
+**[Nederlandse versie / Dutch website](https://the-cyberspace.github.io/open-koppelingen/)**: the website is in
+Dutch first, with the core pages also [in English](https://the-cyberspace.github.io/open-koppelingen/en/).
 
 [![CI](https://github.com/the-cyberspace/open-koppelingen/actions/workflows/ci.yml/badge.svg)](https://github.com/the-cyberspace/open-koppelingen/actions/workflows/ci.yml)
 [![Website](https://github.com/the-cyberspace/open-koppelingen/actions/workflows/pages.yml/badge.svg)](https://the-cyberspace.github.io/open-koppelingen/)
-[![Inhoud: CC BY 4.0](https://img.shields.io/badge/inhoud-CC%20BY%204.0-lightgrey.svg)](LICENSE)
+[![Content: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE-CODE)
 
-Steeds meer mensen gebruiken thuis software als [Home Assistant](https://www.home-assistant.io/) om
-energie te besparen, de afvalkalender niet te vergeten of te zien wanneer stroom goedkoop en groen
-is. Dat werkt het best als organisaties hun gegevens aanbieden via een **open, gedocumenteerde
-koppeling (API)**. Dit project helpt daarbij: met voorstellen per sector, een handreiking voor een
-goede API, de juridische achtergrond, briefsjablonen en werkende voorbeelden.
+More and more people use software such as [Home Assistant](https://www.home-assistant.io/) at home to
+save energy, remember the waste collection day or see when electricity is cheap and green. That
+works best when organisations offer their data through an **open, documented interface (API)**.
+**Open koppelingen** ("open connections") helps with that: proposals per sector, guidelines for a
+good API, the legal background, request templates and working examples.
 
-**Website:** <https://the-cyberspace.github.io/open-koppelingen/>
+The project started in the Netherlands, so the first audience is Dutch and most website pages are
+in Dutch. The core pages are available in English (see [below](#whats-inside)).
 
-## Zo ziet dat eruit
+## What it looks like
 
-![Home Assistant-dashboard met de actuele stroomprijs, het goedkoopste kwartier, verbruik en teruglevering van gisteren, en de afvalkalender met de volgende ophaaldag. Alle data is fictief.](docs/images/voorbeeld-dashboard.png)
+![Home Assistant dashboard showing the current electricity price, the cheapest quarter-hour, yesterday's usage and feed-in, and the waste collection calendar with the next collection day. All data is fictitious.](docs/images/voorbeeld-dashboard.png)
 
-*Een echte Home Assistant (2026.12) met data uit de voorbeeld-API's van dit project. Alle data is
-fictief.* Links: wat een energieleverancier kan aanbieden (actuele prijs, goedkoopste kwartier,
-tarief, verbruik). Rechts: een afvalkalender als open data, met een herinnering de avond van
-tevoren. Precies dit voorbeeld kun je zelf draaien, zie [Voorbeelden](#voorbeelden).
+*A real Home Assistant (2026.12) showing data from this project's example APIs (fictitious data,
+Dutch interface).* Left: what an energy supplier can offer (current price, cheapest quarter-hour,
+tariff, usage). Right: a waste collection calendar as open data, with a reminder the evening
+before. You can run exactly this example yourself, see [Examples](#examples).
 
-![Schema: een organisatie biedt een gedocumenteerde open API aan, met toestemming van de klant, webhooks en een open licentie; Home Assistant, apps, onderzoekers en buurtinitiatieven bouwen erop.](docs/images/schema-open-koppelingen.png)
+![Schema: an organisation offers a documented open API with customer consent, webhooks and an open licence; Home Assistant, apps, researchers and community projects build on it.](docs/images/schema-open-apis-en.png)
 
-## Voor wie?
+## Who is it for?
 
-| Je bent... | Begin hier |
+| You are... | Start here |
 |---|---|
-| **Organisatie** (bedrijf, gemeente, netbeheerder, waterbedrijf, winkel, vervoerder, corporatie) | [Waarom een open API?](docs/waarom.md) · [Voorstellen per sector](docs/voorstellen/index.md) · [API-handreiking](docs/handreiking.md) |
-| **Burger of gebruiker** die een organisatie wil vragen om een koppeling | [Burgerkit met briefsjablonen](docs/burgerkit/index.md) · [Tracker van verzoeken](docs/tracker.md) |
-| **Ontwikkelaar** | [Voorbeelden: OpenAPI, mock-server, Home Assistant](docs/voorbeelden.md) · [Goede voorbeelden uit de praktijk](docs/goede-voorbeelden.md) |
-| **Beleidsmaker of jurist** | [Juridische context (AVG, Data Act, Open Data-richtlijn)](docs/juridisch.md) |
+| **An organisation** (company, municipality, grid operator, water company, shop, transport operator, housing association) | [Why an open API?](docs/en/why.md) · [Proposals per sector](docs/voorstellen/index.md) (Dutch) · [API guidelines](docs/en/guidelines.md) |
+| **A citizen or user** who wants to ask an organisation for an API | [Citizen kit with request templates](docs/en/citizen-kit.md) · [Tracker of requests](docs/tracker.md) (Dutch) |
+| **A developer** | [Examples: OpenAPI, mock server, Home Assistant](docs/voorbeelden.md) (Dutch text, code in English) · [Good examples in practice](docs/goede-voorbeelden.md) (Dutch) |
+| **A policy maker or lawyer** | [Legal context (GDPR, Data Act, Open Data Directive)](docs/en/legal.md) |
 
-## Wat staat erin?
+## What's inside
 
-- **[Waarom](docs/waarom.md)**: de businesscase in gewone taal: minder klantenservice, meer
-  innovatie, energietransitie, vertrouwen.
-- **[Goede voorbeelden](docs/goede-voorbeelden.md)**: bestaande open API's en datasets
-  (Energy-Charts, KNMI, PDOK, RDW, NS, Tibber, ...) met licentie, sleutel en limieten.
-- **[Voorstellen per sector](docs/voorstellen/index.md)**: welke data, welke endpoints, wat
-  mensen ermee kunnen en waar je op moet letten voor privacy.
-- **[API-handreiking](docs/handreiking.md)**: OpenAPI 3.1, OAuth 2.0 met toestemming per klant,
-  webhooks, rate limits, versiebeheer, sandbox, open licenties, lokale toegang tot apparaten,
-  security by design. Sluit aan op de NL API Design Rules.
-- **[Juridische context](docs/juridisch.md)**: AVG art. 20, de EU Data Act, de Open
-  Data-richtlijn / Wet hergebruik van overheidsinformatie en de Woo. *Geen juridisch advies.*
-- **[Burgerkit](docs/burgerkit/index.md)**: vriendelijke, korte briefsjablonen (NL en EN) en tips.
-- **[Tracker](docs/tracker.md)**: welke verzoeken lopen er en wat was de reactie?
-- **[Voorbeelden](docs/voorbeelden.md)**: twee OpenAPI 3.1-specificaties, een mock-server, een
-  Home Assistant-package, een voorbeeld-integratie en een webhook-ontvanger. Alles getest in CI,
-  ook in een echte Home Assistant.
+- **[Why](docs/en/why.md)**: the business case in plain language: fewer customer service
+  questions, more innovation, the energy transition, trust.
+- **[Good examples](docs/goede-voorbeelden.md)** (Dutch): existing open APIs and datasets
+  (Energy-Charts, KNMI, PDOK, RDW, NS, Tibber, ...) with their licence, key and limits.
+- **[Proposals per sector](docs/voorstellen/index.md)** (Dutch): which data, which endpoints, what
+  people can do with them and what to watch out for regarding privacy.
+- **[API guidelines](docs/en/guidelines.md)**: OpenAPI 3.1, OAuth 2.0 with consent per customer,
+  webhooks, rate limits, versioning, sandbox, open licences, local access to devices, security by
+  design. Aligned with the Dutch NL API Design Rules.
+- **[Legal context](docs/en/legal.md)**: GDPR Art. 20, the EU Data Act, the Open Data Directive
+  and its Dutch implementation, and the Dutch Open Government Act (Woo). *Not legal advice.*
+- **[Citizen kit](docs/en/citizen-kit.md)**: friendly, short request templates (Dutch and English)
+  and tips.
+- **[Tracker](docs/tracker.md)** (Dutch): which requests are open and what was the response?
+- **[Examples](docs/voorbeelden.md)**: two OpenAPI 3.1 specifications, a mock server, a Home
+  Assistant package, an example integration and a signed-webhook receiver. All tested in CI,
+  including in a real Home Assistant.
 
-## Voorbeelden
+## Examples
 
 ```bash
-# Mock-server starten (alleen Python 3.10 of nieuwer nodig, geen extra pakketten)
+# Start the mock server (only Python 3.10 or newer, no extra packages)
 python3 examples/mock-server/mock_server.py --port 8080
 
-# Afvalkalender (open data, geen sleutel)
+# Waste collection calendar (open data, no key)
 curl "http://127.0.0.1:8080/waste/v1/collections?postalCode=1234AB&houseNumber=1"
 
-# Dynamische prijzen van vandaag (met de demo-sleutel)
+# Today's dynamic prices (with the demo key)
 curl -H "Authorization: Bearer demo-token" http://127.0.0.1:8080/energy/v1/prices
 ```
 
-Zie [docs/voorbeelden.md](docs/voorbeelden.md) voor de Home Assistant-kant en de tests.
+See [docs/voorbeelden.md](docs/voorbeelden.md) for the Home Assistant side and the tests.
 
-## Meedoen
+## Contributing
 
-Iedereen kan bijdragen: een voorstel voor een organisatie, een reactie die je kreeg, een
-verbetering van de tekst of de voorbeelden. Lees [CONTRIBUTING.md](CONTRIBUTING.md) en de
-[gedragscode](CODE_OF_CONDUCT.md). Toon: positief, uitnodigend en feitelijk.
+Everyone can contribute: a proposal for an organisation, a response you received, an improvement
+to the text or the examples. Read [CONTRIBUTING.md](CONTRIBUTING.md) and the
+[Code of Conduct](CODE_OF_CONDUCT.md). Tone: positive, inviting and factual. Issues and pull
+requests are welcome in English or Dutch.
 
-## Licentie
+## Licence
 
-- **Inhoud** (teksten, sjablonen, afbeeldingen): [CC BY 4.0](LICENSE). Je mag alles hergebruiken,
-  ook in je eigen brieven en presentaties, met bronvermelding: *"open-koppelingen,
+- **Content** (texts, templates, images): [CC BY 4.0](LICENSE). You may reuse everything, also in
+  your own letters and presentations, with attribution: *"open-koppelingen,
   <https://github.com/the-cyberspace/open-koppelingen>, CC BY 4.0"*.
-- **Code en voorbeelden** (alles onder `examples/` en `tests/`, plus de workflows):
+- **Code and examples** (everything under `examples/` and `tests/`, plus the workflows):
   [MIT](LICENSE-CODE).
 
-Briefsjablonen mag je zonder bronvermelding versturen; een link naar dit project wordt wel
-gewaardeerd.
+You may send the request templates without attribution; a link to this project is appreciated.
 
 ---
 
-## English summary
+## Nederlands
 
-**Open koppelingen** ("open connections") encourages companies and public bodies to offer open,
-documented APIs and open data, so that people and the open-source community (Home Assistant and
-others) can build useful things. It contains:
-
-- the [business case](docs/en/why.md) for organisations;
-- [API guidelines](docs/en/guidelines.md) (OpenAPI 3.1, OAuth 2.0 consent, webhooks, versioning,
-  open licences, local device access), aligned with the Dutch NL API Design Rules;
-- the [legal context](docs/en/legal.md) (GDPR Art. 20, EU Data Act, Open Data Directive), *not legal
-  advice*;
-- a [citizen kit](docs/en/citizen-kit.md) with friendly request templates;
-- tested [examples](docs/voorbeelden.md): two OpenAPI 3.1 specs, a mock server, a Home Assistant
-  package, an example integration and a signed-webhook receiver.
-
-Most pages are in Dutch because the first audience is the Netherlands; the core pages are also
-available [in English](docs/en/index.md). Content is CC BY 4.0, code is MIT.
+**Open koppelingen** moedigt bedrijven en overheden aan om open, gedocumenteerde API's en open data
+aan te bieden, zodat mensen en de open-sourcegemeenschap (zoals Home Assistant) er nuttige dingen
+mee kunnen bouwen. De volledige Nederlandse tekst staat op de website:
+<https://the-cyberspace.github.io/open-koppelingen/>, met voorstellen per sector, een
+API-handreiking, de juridische context, een burgerkit met briefsjablonen en een tracker van
+verzoeken. Meedoen kan in het Nederlands, zie [CONTRIBUTING.nl.md](CONTRIBUTING.nl.md).

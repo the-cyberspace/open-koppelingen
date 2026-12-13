@@ -1,65 +1,51 @@
-# Bijdragen aan open-koppelingen
+# Contributing to open-koppelingen
 
-*English below.*
+*Nederlandse versie: [CONTRIBUTING.nl.md](CONTRIBUTING.nl.md).*
 
-Fijn dat je wilt bijdragen! Alles is welkom: een organisatie voorstellen, een reactie melden, een
-fout verbeteren, een goed voorbeeld toevoegen of de code verbeteren.
+Thank you for contributing! Everything is welcome: suggesting an organisation, reporting a
+response, fixing an error, adding a good example or improving the code. Issues and pull requests
+may be written in English or Dutch.
 
-## Manieren om bij te dragen
+## Ways to contribute
 
-| Wat | Hoe |
+| What | How |
 |---|---|
-| Een organisatie voorstellen of een verzoek melden | [Issue "Organisatie voorstellen"](https://github.com/the-cyberspace/open-koppelingen/issues/new?template=organisatie-voorstellen.yml) |
-| Een reactie van een organisatie delen | [Issue "Reactie melden"](https://github.com/the-cyberspace/open-koppelingen/issues/new?template=reactie-melden.yml) |
-| Tekst, voorbeelden of code verbeteren | [Issue "Verbetering"](https://github.com/the-cyberspace/open-koppelingen/issues/new?template=verbetering.yml) of direct een pull request |
+| Suggest an organisation or report a request you sent | [Issue "Suggest an organisation"](https://github.com/the-cyberspace/open-koppelingen/issues/new?template=organisatie-voorstellen.yml) |
+| Share a response from an organisation | [Issue "Report a response"](https://github.com/the-cyberspace/open-koppelingen/issues/new?template=reactie-melden.yml) |
+| Improve text, examples or code | [Issue "Improvement"](https://github.com/the-cyberspace/open-koppelingen/issues/new?template=verbetering.yml) or a pull request straight away |
 
-## Afspraken
+## Ground rules
 
-- **Toon:** positief, uitnodigend en feitelijk. Nooit beschuldigend naar organisaties.
-- **Bronnen:** elke bewering over een organisatie, API, licentie of wet heeft een link naar een
-  officiële bron (de eigen site van de organisatie, eur-lex.europa.eu, wetten.overheid.nl,
-  rijksoverheid.nl, autoriteitpersoonsgegevens.nl, ...). Geen geruchten of aannames.
-- **Privacy:** geen persoonsgegevens in issues, pull requests of de tracker: geen namen van
-  medewerkers, e-mailadressen, klantnummers, adressen of volledige e-mails. Vat samen in je eigen
-  woorden.
-- **Juridisch:** we geven geen juridisch advies; formuleer voorzichtig en verwijs naar de bron.
-- **Taal:** Nederlands is de hoofdtaal; Engelse vertalingen van kernpagina's staan in `docs/en/`.
-  Gebruik "Marketplace" voor de Home Assistant Marketplace.
+- **Tone:** positive, inviting and factual. Never accusatory towards organisations.
+- **Sources:** every claim about an organisation, API, licence or law links to an official source
+  (the organisation's own site, eur-lex.europa.eu, wetten.overheid.nl, rijksoverheid.nl,
+  autoriteitpersoonsgegevens.nl, ...). No rumours or assumptions.
+- **Privacy:** no personal data in issues, pull requests or the tracker: no names of staff, email
+  addresses, customer numbers, addresses or full emails. Summarise in your own words.
+- **Legal:** we do not give legal advice; phrase things carefully and refer to the source.
+- **Language:** on the website Dutch is the main language, because the first audience is the
+  Netherlands; English versions of the core pages live in `docs/en/`. Everything on GitHub itself
+  (README, templates, commit and release texts) is in English. Use "Marketplace" for the Home
+  Assistant Marketplace.
 
-## Lokaal werken
+## Working locally
 
 ```bash
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements-dev.txt -r requirements-docs.txt
-pytest                      # tests van specificaties, mock-server en webhooks
-mkdocs serve                # website op http://127.0.0.1:8000
-python tools/openapi_naar_json.py   # na een wijziging aan een OpenAPI-specificatie
+pytest                      # tests for the specifications, the mock server and webhooks
+mkdocs serve                # website on http://127.0.0.1:8000
+python tools/openapi_naar_json.py   # after changing an OpenAPI specification
 ```
 
-De CI controleert daarnaast Markdown-opmaak, links, de OpenAPI-specificaties (Spectral en de
-ADR-checker) en draait een rooktest in een echte Home Assistant.
+CI also checks Markdown formatting, links, the OpenAPI specifications (Spectral and the ADR
+checker) and runs a smoke test in a real Home Assistant.
 
 ## Pull requests
 
-1. Maak een branch, houd de wijziging klein en beschrijf waarom.
-2. Werk zo nodig `CHANGELOG.md` bij.
-3. Zorg dat de CI groen is.
+1. Create a branch, keep the change small and explain why.
+2. Update `CHANGELOG.md` if needed.
+3. Make sure CI is green.
 
-Door bij te dragen ga je ermee akkoord dat je bijdrage onder de licenties van dit project valt:
-CC BY 4.0 voor inhoud en MIT voor code. Lees ook de [gedragscode](CODE_OF_CONDUCT.md).
-
----
-
-## Contributing (English)
-
-Thank you for contributing! You can suggest an organisation, report a response, fix an error, add a
-good example or improve the code, using the issue templates above or a pull request.
-
-Ground rules: keep the tone positive, inviting and factual; back every claim with a link to an
-official source; never post personal data (names of staff, email addresses, customer numbers,
-full emails); do not give legal advice. Dutch is the main language; English versions of core pages
-live in `docs/en/`.
-
-Run `pytest` and `mkdocs serve` locally (see above). By contributing you agree that your
-contribution is licensed under CC BY 4.0 (content) and MIT (code), and you agree to follow the
-[Code of Conduct](CODE_OF_CONDUCT.md).
+By contributing you agree that your contribution is licensed under the licences of this project:
+CC BY 4.0 for content and MIT for code. Please also read the [Code of Conduct](CODE_OF_CONDUCT.md).

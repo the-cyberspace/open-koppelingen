@@ -1,2 +1,2 @@
-# Website
+# Website (MkDocs)
 mkdocs-material==9.8.2

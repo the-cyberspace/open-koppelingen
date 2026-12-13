@@ -1,17 +1,19 @@
-name: Organisatie voorstellen / Suggest an organisation
-description: Stel een organisatie voor die een open koppeling zou kunnen aanbieden, of meld een verstuurd verzoek.
-title: "[Organisatie] "
-labels: ["organisatie"]
+name: Suggest an organisation / Organisatie voorstellen
+description: Suggest an organisation that could offer an open API, or report a request you sent. / Stel een organisatie voor of meld een verstuurd verzoek.
+title: "[Organisation] "
+labels: ["organisation"]
 body:
   - type: markdown
     attributes:
       value: |
-        Dank je! Houd het feitelijk en vriendelijk. **Geen persoonsgegevens** (namen van medewerkers, e-mailadressen, klantnummers).
+        Thank you! Keep it factual and friendly. **No personal data** (names of staff, email addresses, customer numbers). English or Dutch is fine.
+
+        *Dank je! Houd het feitelijk en vriendelijk. **Geen persoonsgegevens.** Nederlands of Engels mag allebei.*
   - type: input
     id: organisatie
     attributes:
-      label: Organisatie
-      placeholder: "Bijv. Energiebedrijf X"
+      label: Organisation / Organisatie
+      placeholder: "E.g. Energy company X / Bijv. Energiebedrijf X"
     validations:
       required: true
   - type: dropdown
@@ -19,48 +21,48 @@ body:
     attributes:
       label: Sector
       options:
-        - Energieleverancier
-        - Netbeheerder
-        - Gemeente / afvalinzamelaar
-        - Waterbedrijf / waterschap
-        - Supermarkt / winkel
-        - Vervoer
-        - Woningcorporatie
-        - Fabrikant van apparaten
-        - Overheid (overig)
-        - Anders
+        - Energy supplier / Energieleverancier
+        - Grid operator / Netbeheerder
+        - Municipality or waste collector / Gemeente of afvalinzamelaar
+        - Water company or water board / Waterbedrijf of waterschap
+        - Supermarket or shop / Supermarkt of winkel
+        - Transport / Vervoer
+        - Housing association / Woningcorporatie
+        - Device manufacturer / Fabrikant van apparaten
+        - Government (other) / Overheid (overig)
+        - Other / Anders
     validations:
       required: true
   - type: textarea
     id: gegevens
     attributes:
-      label: Welke gegevens of koppeling?
-      description: Wat zou de organisatie kunnen aanbieden, en wat kunnen mensen ermee?
+      label: Which data or API? / Welke gegevens of koppeling?
+      description: What could the organisation offer, and what can people do with it? / Wat zou de organisatie kunnen aanbieden, en wat kunnen mensen ermee?
     validations:
       required: true
   - type: input
     id: bron
     attributes:
-      label: Officiële bron of contactpagina
-      description: Link naar de eigen site van de organisatie (contact, open data, ontwikkelaarsportaal).
+      label: Official source or contact page / Officiële bron of contactpagina
+      description: Link to the organisation's own site (contact, open data, developer portal). / Link naar de eigen site van de organisatie.
   - type: dropdown
     id: status
     attributes:
-      label: Is er al een verzoek verstuurd?
+      label: Has a request been sent already? / Is er al een verzoek verstuurd?
       options:
-        - Nee, alleen een voorstel
-        - Ja, verstuurd en wacht op reactie
+        - No, only a suggestion / Nee, alleen een voorstel
+        - Yes, sent and waiting for a response / Ja, verstuurd en wacht op reactie
     validations:
       required: true
   - type: input
     id: datum
     attributes:
-      label: Datum en kanaal van het verzoek (indien verstuurd)
-      placeholder: "2026-12-13, contactformulier"
+      label: Date and channel of the request (if sent) / Datum en kanaal van het verzoek (indien verstuurd)
+      placeholder: "2026-12-13, contact form / contactformulier"
   - type: checkboxes
     id: privacy
     attributes:
       label: Privacy
       options:
-        - label: Ik heb geen persoonsgegevens opgenomen.
+        - label: I did not include any personal data. / Ik heb geen persoonsgegevens opgenomen.
           required: true

@@ -1,29 +1,31 @@
-# Beveiligingsbeleid / Security policy
+# Security policy
 
-## Nederlands
+## Reporting a vulnerability
 
-Dit project bevat documentatie en **voorbeeldcode** (een mock-server, een Home Assistant-voorbeeld
-en een webhook-ontvanger). De voorbeelden zijn bedoeld om van te leren en lokaal te testen, niet
-om op internet te draaien.
+This project contains documentation and **example code** (a mock server, a Home Assistant example
+and a webhook receiver). The examples are meant for learning and local testing, not for running
+on the internet.
 
-Vind je toch een beveiligingsprobleem, bijvoorbeeld in de controle van webhook-handtekeningen of
-in advies in de [API-handreiking](docs/handreiking.md) dat tot een onveilige API zou leiden?
-Meld het dan **privé** via [GitHub Security Advisories](https://github.com/the-cyberspace/open-koppelingen/security/advisories/new)
-("Report a vulnerability"). Open geen openbaar issue. We reageren zo snel mogelijk, streven naar
-een eerste reactie binnen een week, en vermelden je graag (als je dat wilt) bij de oplossing.
+If you still find a security problem, for example in the verification of webhook signatures, or
+advice in the [API guidelines](docs/en/guidelines.md) that would lead to an insecure API, please
+report it **privately** via
+[GitHub Security Advisories](https://github.com/the-cyberspace/open-koppelingen/security/advisories/new)
+("Report a vulnerability"). Do not open a public issue. We respond as soon as possible, aim for a
+first response within a week, and are happy to credit you in the fix (if you want).
 
-Kwetsbaarheden in API's of apparaten van **andere organisaties** meld je bij die organisatie zelf,
-bij voorkeur via hun `security.txt` of meldbeleid. Zie ook het
+Report vulnerabilities in APIs or devices of **other organisations** to that organisation itself,
+preferably via their `security.txt` or disclosure policy. See also the Dutch
 [NCSC](https://www.ncsc.nl/contact/kwetsbaarheid-melden).
 
-## English
-
-This project contains documentation and **example code** meant for learning and local testing.
-Please report security issues **privately** via
-[GitHub Security Advisories](https://github.com/the-cyberspace/open-koppelingen/security/advisories/new).
-Do not open a public issue. Vulnerabilities in other organisations' APIs or devices should be
-reported to those organisations directly.
+## Supported versions
 
 | Version | Supported |
 |---|---|
 | `main` | Yes |
+
+## Nederlands
+
+Meld een beveiligingsprobleem **privé** via
+[GitHub Security Advisories](https://github.com/the-cyberspace/open-koppelingen/security/advisories/new),
+niet in een openbaar issue. Kwetsbaarheden in API's of apparaten van andere organisaties meld je bij
+die organisatie zelf.

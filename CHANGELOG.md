@@ -1,19 +1,27 @@
 # Changelog
 
-Alle noemenswaardige wijzigingen in dit project. Het formaat volgt
-[Keep a Changelog](https://keepachangelog.com/nl/1.1.0/) en het project gebruikt
-[Semantic Versioning](https://semver.org/) voor de voorbeeld-API's.
+All notable changes to this project. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
+[Semantic Versioning](https://semver.org/) for the example APIs.
 
 ## [Unreleased]
 
+### Changed
+
+- Everything on GitHub itself is now in English: README (English first, with a link to the Dutch
+  website), contributing guide (`CONTRIBUTING.md`, Dutch version in `CONTRIBUTING.nl.md`), security
+  policy, changelog, citation file, issue and pull request templates, and CI job names. The website
+  stays Dutch first, with the English core pages.
+
 ## [1.0.0] - 2026-12-13
 
-### Toegevoegd
+### Added
 
-- Website (MkDocs Material) met visie, businesscase per sector, goede voorbeelden, voorstellen
-  per sector, API-handreiking, juridische context, burgerkit en tracker.
-- Engelse versies van de kernpagina's.
-- Voorbeeld-specificaties (OpenAPI 3.1) voor verbruik en tarieven, en voor de afvalkalender.
-- Mock-server, Home Assistant-package, voorbeeld-integratie en webhook-ontvanger.
-- CI: markdownlint, linkcheck, OpenAPI-validatie (openapi-spec-validator, Spectral, ADR-checker),
-  pytest, hassfest en een rooktest in een echte Home Assistant.
+- Website (MkDocs Material) with the vision, a business case per sector, good examples, proposals
+  per sector, API guidelines, legal context, a citizen kit and a tracker.
+- English versions of the core pages.
+- Example specifications (OpenAPI 3.1) for usage and tariffs, and for the waste collection
+  calendar.
+- Mock server, Home Assistant package, example integration and webhook receiver.
+- CI: markdownlint, link check, OpenAPI validation (openapi-spec-validator, Spectral, ADR checker),
+  pytest, hassfest and a smoke test in a real Home Assistant.

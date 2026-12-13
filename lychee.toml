@@ -1,5 +1,5 @@
-# Linkcheck (lychee). Sommige officiële sites blokkeren geautomatiseerde clients of geven een
-# JavaScript-controle (202); die links zijn handmatig nagekeken.
+# Link check (lychee). Some official sites block automated clients or return a JavaScript
+# challenge (202); those links were checked by hand.
 max_concurrency = 8
 max_retries = 3
 timeout = 30
@@ -7,12 +7,12 @@ accept = ["200..=299", "429"]
 user_agent = "Mozilla/5.0 (compatible; open-koppelingen-linkcheck)"
 exclude_path = ["site", "node_modules", "CODE_OF_CONDUCT.md"]
 exclude = [
-  # lokaal, fictief of voorbeelden
+  # local, fictitious or examples
   '^https?://(localhost|127\.0\.0\.1|homeassistant\.local)',
   '^https?://([a-z0-9-]+\.)?example\.(com|org)',
   '^https?://<',
   '^http://MOCK_HOST',
-  # blokkeren bots of tonen een JavaScript-controle (handmatig nagekeken)
+  # block bots or show a JavaScript challenge (checked by hand)
   '^https://wetten\.overheid\.nl/',
   '^https://www\.autoriteitpersoonsgegevens\.nl/',
   '^https://eur-lex\.europa\.eu/',
@@ -22,9 +22,9 @@ exclude = [
   '^https://www\.liander\.nl/',
   '^https://developer\.tibber\.com/',
   '^https://www\.luchtmeetnet\.nl/',
-  # vereisen inloggen
+  # require login
   '^https://github\.com/the-cyberspace/open-koppelingen/(issues/new|security/advisories/new)',
-  # eigen site: bestaat pas na de eerste deploy
+  # own site: only exists after the first deploy
   '^https://the-cyberspace\.github\.io/open-koppelingen',
   # badges
   '^https://img\.shields\.io/',

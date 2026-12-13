@@ -1,14 +1,14 @@
-# Markdown-regels (markdownlint-cli2)
+# Markdown rules (markdownlint-cli2)
 config:
   default: true
-  MD013: false          # regellengte: tabellen en links worden lang
+  MD013: false          # line length: tables and links get long
   MD033:
     allowed_elements: [a, div, small, br]
-  MD036: false          # nadruk als korte kop (bv. "English below") is bewust
-  MD046: false          # MkDocs-admonities gebruiken inspringing
-  MD060: false          # tabelopmaak niet afdwingen
+  MD036: false          # emphasis as a short heading (e.g. a tagline) is intentional
+  MD046: false          # MkDocs admonitions use indentation
+  MD060: false          # do not enforce table style
   MD024:
-    siblings_only: true # zelfde subkop onder verschillende secties mag
+    siblings_only: true # the same sub-heading under different sections is fine
 ignores:
   - "node_modules/**"
   - "site/**"

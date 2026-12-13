@@ -1,9 +1,9 @@
 cff-version: 1.2.0
-message: "Als je dit project gebruikt of citeert, vermeld het dan zo. / If you use or cite this project, please cite it as below."
-title: "Open koppelingen: open API's voor een slim en open thuis"
+message: "If you use or cite this project, please cite it as below."
+title: "Open koppelingen: open APIs for the open smart home"
 abstract: >-
-  Voorstellen, een API-handreiking, juridische context, briefsjablonen en geteste voorbeelden om
-  organisaties te stimuleren open, gedocumenteerde API's en open data aan te bieden.
+  Proposals, API guidelines, legal context, request templates and tested examples that encourage
+  organisations to offer open, documented APIs and open data.
 type: software
 authors:
   - name: "the-cyberspace and contributors"
