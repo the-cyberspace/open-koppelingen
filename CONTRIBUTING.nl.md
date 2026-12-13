@@ -49,4 +49,3 @@ ADR-checker) en draait een rooktest in een echte Home Assistant.
 
 Door bij te dragen ga je ermee akkoord dat je bijdrage onder de licenties van dit project valt:
 CC BY 4.0 voor inhoud en MIT voor code. Lees ook de [gedragscode](CODE_OF_CONDUCT.md).
-
