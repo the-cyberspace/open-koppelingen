@@ -79,7 +79,7 @@ verbetering van de tekst of de voorbeelden. Lees [CONTRIBUTING.md](CONTRIBUTING.
 
 - **Inhoud** (teksten, sjablonen, afbeeldingen): [CC BY 4.0](LICENSE). Je mag alles hergebruiken,
   ook in je eigen brieven en presentaties, met bronvermelding: *"open-koppelingen,
-  https://github.com/the-cyberspace/open-koppelingen, CC BY 4.0"*.
+  <https://github.com/the-cyberspace/open-koppelingen>, CC BY 4.0"*.
 - **Code en voorbeelden** (alles onder `examples/` en `tests/`, plus de workflows):
   [MIT](LICENSE-CODE).
 

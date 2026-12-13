@@ -403,7 +403,11 @@ class Handler(BaseHTTPRequestHandler):
             self.state.webhooks[sub["id"]] = sub
             return self.send_json(201, sub)
         if path.startswith("/webhooks/") and method == "DELETE":
-            if self.state.webhooks.pop(path.removeprefix("/webhooks/"), None) is None:
+            webhook_id = path.removeprefix("/webhooks/")
+            if not (webhook_id.startswith("wh_") and len(webhook_id) == 15
+                    and all(c in "0123456789abcdef" for c in webhook_id[3:])):
+                raise ApiError(400, "Ongeldige invoer", "webhookId heeft de vorm wh_ plus 12 hexadecimale tekens")
+            if self.state.webhooks.pop(webhook_id, None) is None:
                 raise ApiError(404, "Niet gevonden", "Onbekende webhook")
             return self.send(204)
         raise ApiError(404, "Niet gevonden", f"Onbekend pad: {path}")

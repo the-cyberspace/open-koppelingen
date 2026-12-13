@@ -103,10 +103,12 @@ met alleen standaardonderdelen van Home Assistant kunt:
 Zo gebruik je het:
 
 1. Kopieer het bestand naar `<config>/packages/` en laad packages in `configuration.yaml`:
+
    ```yaml
    homeassistant:
      packages: !include_dir_named packages
    ```
+
 2. Vervang `MOCK_HOST` door het adres van de mock-server, bijvoorbeeld `192.0.2.10:8080`.
 3. Zet in `secrets.yaml`: `open_koppelingen_token: "Bearer demo-token"`.
 4. Herstart Home Assistant.

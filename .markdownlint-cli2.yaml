@@ -7,6 +7,8 @@ config:
   MD036: false          # nadruk als korte kop (bv. "English below") is bewust
   MD046: false          # MkDocs-admonities gebruiken inspringing
   MD060: false          # tabelopmaak niet afdwingen
+  MD024:
+    siblings_only: true # zelfde subkop onder verschillende secties mag
 ignores:
   - "node_modules/**"
   - "site/**"

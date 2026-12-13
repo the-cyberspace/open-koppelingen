@@ -2,7 +2,7 @@
 
 !!! warning "Not legal advice"
     An overview of rules relevant to open APIs, with links to official texts. **Not legal advice.**
-    Checked on 13 December 2026. The Dutch version is [here](../juridisch.md).
+    Checked on 13 December 2026. See also the [Dutch version](../juridisch.md).
 
 ## GDPR Article 20: data portability
 

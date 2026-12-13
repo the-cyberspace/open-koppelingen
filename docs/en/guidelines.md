@@ -1,8 +1,8 @@
 # API guidelines
 
 Practical guidelines for an API that customers, citizens and developers love to build on. For Dutch
-public bodies this aligns with the mandatory NL API Design Rules. The full Dutch version is
-[here](../handreiking.md).
+public bodies this aligns with the mandatory NL API Design Rules. See also the full
+[Dutch version of the guidelines](../handreiking.md).
 
 1. **Start small and read-only.** Pick the most requested, least sensitive data. Publish a draft
    specification and ask the community for feedback.

@@ -20,6 +20,8 @@ exclude = [
   '^https://www\.acm\.nl/',
   '^https://transparencyplatform\.zendesk\.com/',
   '^https://www\.liander\.nl/',
+  '^https://developer\.tibber\.com/',
+  '^https://www\.luchtmeetnet\.nl/',
   # vereisen inloggen
   '^https://github\.com/the-cyberspace/open-koppelingen/(issues/new|security/advisories/new)',
   # eigen site: bestaat pas na de eerste deploy

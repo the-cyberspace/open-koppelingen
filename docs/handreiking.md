@@ -14,7 +14,13 @@ bedrijven is het een bewezen startpunt. Onderaan staat een [checklist](#checklis
 ## 2. Documenteer met OpenAPI 3.1
 
 - Beschrijf de API in een [OpenAPI 3.1](https://spec.openapis.org/oas/v3.1.0)-bestand en publiceer
-  het. Daarmee kunnen ontwikkelaars documentatie lezen, testen en code genereren.
+  het, bij voorkeur op `<basis-URL>/openapi.json`. Daarmee kunnen ontwikkelaars documentatie lezen,
+  testen en code genereren.
+- **Versie 3.0 of 3.1?** Op de lijst "pas toe of leg uit" van het Forum Standaardisatie staat nu
+  [OpenAPI 3.0](https://www.forumstandaardisatie.nl/open-standaarden/openapi-specification); volgens
+  dezelfde pagina krijgt versie 3.1 die status per 1 januari 2027. De voorbeelden hier gebruiken 3.1,
+  onder meer omdat die webhooks kan beschrijven en volledig JSON Schema gebruikt. De ADR-checker
+  geeft daarom een waarschuwing (geen fout).
 - Geef bij elk endpoint een voorbeeld-response en beschrijf eenheden (kWh, EUR, m³) en tijdzones.
 - Houd een openbare changelog bij.
 - Valideer de specificatie automatisch, bijvoorbeeld met

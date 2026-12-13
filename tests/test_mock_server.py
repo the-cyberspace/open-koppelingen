@@ -115,6 +115,7 @@ def test_webhook_crud(mock, specs):
     assert "secret" not in listed["webhooks"][0]
     assert request(f"{mock}/energy/v1/webhooks/{created['id']}", "DELETE", TOKEN)[0] == 204
     assert request(f"{mock}/energy/v1/webhooks/{created['id']}", "DELETE", TOKEN)[0] == 404
+    assert request(f"{mock}/energy/v1/webhooks/onzin", "DELETE", TOKEN)[0] == 400
 
 
 def test_webhook_rejects_bad_events(mock):

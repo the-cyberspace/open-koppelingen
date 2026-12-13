@@ -446,7 +446,8 @@
             "in": "path",
             "required": true,
             "schema": {
-              "type": "string"
+              "type": "string",
+              "pattern": "^wh_[0-9a-f]{12}$"
             }
           }
         ],
@@ -458,6 +459,9 @@
                 "$ref": "#/components/headers/API-Version"
               }
             }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
           },
           "401": {
             "$ref": "#/components/responses/Unauthorized"

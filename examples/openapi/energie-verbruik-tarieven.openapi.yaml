@@ -267,12 +267,15 @@ paths:
           required: true
           schema:
             type: string
+            pattern: "^wh_[0-9a-f]{12}$"
       responses:
         "204":
           description: Verwijderd.
           headers:
             API-Version:
               $ref: "#/components/headers/API-Version"
+        "400":
+          $ref: "#/components/responses/BadRequest"
         "401":
           $ref: "#/components/responses/Unauthorized"
         "404":

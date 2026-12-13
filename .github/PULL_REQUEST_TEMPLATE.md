@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-file MD041 -->
 ## Wat en waarom
 
 <!-- Korte beschrijving van de wijziging en de reden. -->

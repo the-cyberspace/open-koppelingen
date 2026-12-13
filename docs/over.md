@@ -16,7 +16,7 @@ is gestart door een Home Assistant-gebruiker en staat open voor iedereen die wil
 ## Licentie
 
 - **Inhoud** (teksten, sjablonen, afbeeldingen): [Creative Commons Naamsvermelding 4.0 Internationaal (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.nl).
-  Bronvermelding: *"open-koppelingen, https://github.com/the-cyberspace/open-koppelingen, CC BY 4.0"*.
+  Bronvermelding: *"open-koppelingen, <https://github.com/the-cyberspace/open-koppelingen>, CC BY 4.0"*.
 - **Code en voorbeelden** (`examples/`, `tests/`, `tools/`, workflows): [MIT](https://github.com/the-cyberspace/open-koppelingen/blob/main/LICENSE-CODE).
 - **Briefsjablonen** mag je versturen zonder bronvermelding.
 

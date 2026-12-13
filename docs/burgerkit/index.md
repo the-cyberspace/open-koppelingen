@@ -39,4 +39,4 @@ naar is. Deze kit maakt het makkelijk.
 
 Je mag in je brief verwijzen naar deze site, bijvoorbeeld:
 
-> Meer achtergrond en voorbeelden staan op https://the-cyberspace.github.io/open-koppelingen/
+> Meer achtergrond en voorbeelden staan op <https://the-cyberspace.github.io/open-koppelingen/>

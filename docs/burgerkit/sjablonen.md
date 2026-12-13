@@ -22,7 +22,7 @@ gebruiken, ook zonder bronvermelding.
 >
 > Voor jullie kan het minder vragen bij de klantenservice opleveren en stabiel, voorspelbaar
 > verkeer in plaats van onofficiële koppelingen. Voorbeelden en een technische handreiking staan op
-> https://the-cyberspace.github.io/open-koppelingen/
+> <https://the-cyberspace.github.io/open-koppelingen/>
 >
 > Ik denk graag mee of test een eerste versie.
 >
@@ -44,7 +44,7 @@ gebruiken, ook zonder bronvermelding.
 >
 > Dat past bij het open-databeleid van de overheid. Het kan minder verkeerd aangeboden containers
 > en minder vragen opleveren. Voorbeelden staan op
-> https://the-cyberspace.github.io/open-koppelingen/
+> <https://the-cyberspace.github.io/open-koppelingen/>
 >
 > Wilt u dit doorzetten naar de juiste afdeling of naar de inzamelaar? Ik denk graag mee over het
 > formaat.
@@ -113,7 +113,7 @@ Stuur het naar het privacyadres of de functionaris gegevensbescherming van de or
 > I would use it to [one concrete sentence].
 >
 > For you it could mean fewer customer-service questions and stable, predictable traffic instead
-> of unofficial integrations. Examples and guidelines: https://the-cyberspace.github.io/open-koppelingen/
+> of unofficial integrations. Examples and guidelines: <https://the-cyberspace.github.io/open-koppelingen/>
 >
 > I would be happy to share ideas or test a first version.
 >
@@ -132,7 +132,7 @@ Stuur het naar het privacyadres of de functionaris gegevensbescherming van de or
 > My suggestion: publish [the waste collection calendar] as open data, for example as a simple API
 > or an iCal feed per postcode and house number, under an open licence (CC0 or CC BY 4.0).
 >
-> This fits the EU Open Data Directive. Examples: https://the-cyberspace.github.io/open-koppelingen/
+> This fits the EU Open Data Directive. Examples: <https://the-cyberspace.github.io/open-koppelingen/>
 >
 > Kind regards,
 > [name]
