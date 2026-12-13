@@ -4,7 +4,8 @@ Werkende voorbeelden om te laten zien hoe klein en concreet een open API kan zij
 de map [`examples/`](https://github.com/the-cyberspace/open-koppelingen/blob/main/examples) en wordt bij elke wijziging automatisch getest, ook in een
 echte Home Assistant. **Alle data is verzonnen.**
 
-![Home Assistant-dashboard met sensoren uit de voorbeeld-API's: stroomprijs nu, goedkoopste kwartier, leveringstarief, termijnbedrag, verbruik en teruglevering van gisteren, en de afvalkalender. Alle data is fictief.](images/voorbeeld-dashboard.png)
+![Home Assistant-dashboard met sensoren uit de voorbeeld-API's: stroomprijs nu, goedkoopste kwartier, leveringstarief, termijnbedrag, verbruik en teruglevering van gisteren, en de afvalkalender met de komende ophaaldagen. Alle data is fictief.](images/voorbeeld-dashboard-light.png#only-light)
+![Home Assistant-dashboard met sensoren uit de voorbeeld-API's: stroomprijs nu, goedkoopste kwartier, leveringstarief, termijnbedrag, verbruik en teruglevering van gisteren, en de afvalkalender met de komende ophaaldagen. Alle data is fictief.](images/voorbeeld-dashboard-dark.png#only-dark)
 
 | Onderdeel | Bestand |
 |---|---|

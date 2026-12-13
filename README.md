@@ -21,14 +21,20 @@ in Dutch. The core pages are available in English (see [below](#whats-inside)).
 
 ## What it looks like
 
-![Home Assistant dashboard showing the current electricity price, the cheapest quarter-hour, yesterday's usage and feed-in, and the waste collection calendar with the next collection day. All data is fictitious.](docs/images/voorbeeld-dashboard.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/voorbeeld-dashboard-dark.png">
+  <img alt="Home Assistant dashboard (Dutch interface) with sensors from the example APIs: current electricity price, cheapest quarter-hour, delivery tariff, monthly instalment, yesterday&#39;s usage and feed-in, and the waste collection calendar with the next collection days. All data is fictitious." src="docs/images/voorbeeld-dashboard-light.png">
+</picture>
 
 *A real Home Assistant (2026.12) showing data from this project's example APIs (fictitious data,
 Dutch interface).* Left: what an energy supplier can offer (current price, cheapest quarter-hour,
 tariff, usage). Right: a waste collection calendar as open data, with a reminder the evening
 before. You can run exactly this example yourself, see [Examples](#examples).
 
-![Schema: an organisation offers a documented open API with customer consent, webhooks and an open licence; Home Assistant, apps, researchers and community projects build on it.](docs/images/schema-open-apis-en.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/schema-open-apis-en-dark.png">
+  <img alt="Schema: an organisation offers a documented open API with customer consent, webhooks and an open licence; Home Assistant, apps, researchers and community projects build on it." src="docs/images/schema-open-apis-en-light.png">
+</picture>
 
 ## Who is it for?
 

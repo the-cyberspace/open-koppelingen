@@ -9,7 +9,8 @@ gedocumenteerde koppeling (API)**. Deze site helpt organisaties én burgers daar
 
 ## Zo ziet dat eruit
 
-![Home Assistant-dashboard met de actuele stroomprijs, het goedkoopste kwartier, verbruik en teruglevering van gisteren, en de afvalkalender met de volgende ophaaldag. Alle data is fictief.](images/voorbeeld-dashboard.png)
+![Home Assistant-dashboard met sensoren uit de voorbeeld-API's: stroomprijs nu, goedkoopste kwartier, leveringstarief, termijnbedrag, verbruik en teruglevering van gisteren, en de afvalkalender met de komende ophaaldagen. Alle data is fictief.](images/voorbeeld-dashboard-light.png#only-light)
+![Home Assistant-dashboard met sensoren uit de voorbeeld-API's: stroomprijs nu, goedkoopste kwartier, leveringstarief, termijnbedrag, verbruik en teruglevering van gisteren, en de afvalkalender met de komende ophaaldagen. Alle data is fictief.](images/voorbeeld-dashboard-dark.png#only-dark)
 
 *Een echte Home Assistant (2026.12) met data uit de [voorbeeld-API's](voorbeelden.md) van dit
 project. Alle data is fictief.*
@@ -22,7 +23,8 @@ project. Alle data is fictief.*
 Niemand hoeft daarvoor een website na te bootsen of een app te kraken. De organisatie houdt de
 regie: zij bepaalt wat er in de API staat, en de klant bepaalt met wie hij zijn gegevens deelt.
 
-![Schema: een organisatie biedt een gedocumenteerde open API aan, met toestemming van de klant, webhooks en een open licentie; Home Assistant, apps, onderzoekers en buurtinitiatieven bouwen erop.](images/schema-open-koppelingen.png)
+![Schema: een organisatie biedt een gedocumenteerde open API aan, met toestemming van de klant, webhooks en een open licentie; Home Assistant, apps, onderzoekers en buurtinitiatieven bouwen erop.](images/schema-open-koppelingen-light.png#only-light)
+![Schema: een organisatie biedt een gedocumenteerde open API aan, met toestemming van de klant, webhooks en een open licentie; Home Assistant, apps, onderzoekers en buurtinitiatieven bouwen erop.](images/schema-open-koppelingen-dark.png#only-dark)
 
 ## Waar wil je beginnen?
 

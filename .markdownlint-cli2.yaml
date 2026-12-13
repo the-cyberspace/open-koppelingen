@@ -3,7 +3,7 @@ config:
   default: true
   MD013: false          # line length: tables and links get long
   MD033:
-    allowed_elements: [a, div, small, br]
+    allowed_elements: [a, div, small, br, picture, source, img]
   MD036: false          # emphasis as a short heading (e.g. a tagline) is intentional
   MD046: false          # MkDocs admonitions use indentation
   MD060: false          # do not enforce table style

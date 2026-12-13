@@ -1,0 +1,65 @@
+{
+  "language": "nl",
+  "shots": [
+    {
+      "name": "voorbeeld-dashboard",
+      "alt": "Home Assistant-dashboard met sensoren uit de voorbeeld-API's: stroomprijs nu, goedkoopste kwartier, leveringstarief, termijnbedrag, verbruik en teruglevering van gisteren, en de afvalkalender met de komende ophaaldagen. Alle data is fictief.",
+      "wait": 5,
+      "columns": 2,
+      "cards": [
+        {
+          "type": "entities",
+          "title": "Energie (voorbeeld-API leverancier)",
+          "entities": [
+            {
+              "entity": "sensor.voorbeeld_stroomprijs_nu",
+              "name": "Stroomprijs nu"
+            },
+            {
+              "entity": "sensor.voorbeeld_goedkoopste_kwartier",
+              "name": "Goedkoopste kwartier"
+            },
+            {
+              "entity": "sensor.voorbeeld_leveringstarief_stroom",
+              "name": "Leveringstarief"
+            },
+            {
+              "entity": "sensor.dynamisch_voorbeeld_monthly_instalment",
+              "name": "Termijnbedrag",
+              "icon": "mdi:calendar-month"
+            },
+            {
+              "entity": "sensor.voorbeeld_stroomverbruik_gisteren",
+              "name": "Verbruik gisteren",
+              "icon": "mdi:transmission-tower-import"
+            },
+            {
+              "entity": "sensor.voorbeeld_teruglevering_gisteren",
+              "name": "Teruglevering gisteren",
+              "icon": "mdi:solar-power"
+            }
+          ]
+        },
+        {
+          "type": "markdown",
+          "title": "Afvalkalender (voorbeeld open data)",
+          "content": "**Volgende ophaling:** {{ states('sensor.voorbeeld_volgende_afvalsoort') }} op {{ as_timestamp(states('sensor.voorbeeld_volgende_afvalophaling')) | timestamp_custom('%d-%m') }}\n\n{% set namen = {'pmd': 'PMD', 'restafval': 'Restafval', 'gft': 'GFT', 'papier': 'Papier'} %}{% for c in state_attr('sensor.voorbeeld_volgende_afvalophaling', 'collections')[:6] %}\n- {{ as_timestamp(c.date) | timestamp_custom('%d-%m') }}: {{ namen.get(c.waste_type, c.waste_type) }}{{ ' (' ~ c.note ~ ')' if c.note }}\n{% endfor %}\n\n<small>Alle data is fictief en komt uit de mock-server van open-koppelingen.</small>"
+        }
+      ]
+    },
+    {
+      "name": "schema-open-koppelingen",
+      "kind": "html",
+      "html": "tools/screenshots/schema.html",
+      "language": "nl",
+      "alt": "Schema: een organisatie biedt een gedocumenteerde open API aan, met toestemming van de klant, webhooks en een open licentie; Home Assistant, apps, onderzoekers en buurtinitiatieven bouwen erop."
+    },
+    {
+      "name": "schema-open-apis-en",
+      "kind": "html",
+      "html": "tools/screenshots/schema.html",
+      "language": "en",
+      "alt": "Schema: an organisation offers a documented open API with customer consent, webhooks and an open licence; Home Assistant, apps, researchers and community projects build on it."
+    }
+  ]
+}
