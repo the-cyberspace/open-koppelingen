@@ -1,0 +1,106 @@
+site_name: Open koppelingen
+site_description: "Open API's voor een slim en open thuis: voorstellen, handreiking, juridische context, briefsjablonen en voorbeelden."
+site_url: https://the-cyberspace.github.io/open-koppelingen/
+repo_url: https://github.com/the-cyberspace/open-koppelingen
+repo_name: the-cyberspace/open-koppelingen
+edit_uri: edit/main/docs/
+copyright: "Inhoud: CC BY 4.0 · Code: MIT · open-koppelingen"
+
+theme:
+  name: material
+  language: nl
+  icon:
+    logo: material/api
+  favicon: images/favicon.svg
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - content.code.copy
+    - content.action.edit
+    - search.suggest
+    - search.highlight
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Donkere modus
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Lichte modus
+
+extra:
+  alternate:
+    - name: Nederlands
+      link: /open-koppelingen/
+      lang: nl
+    - name: English
+      link: /open-koppelingen/en/
+      lang: en
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/the-cyberspace/open-koppelingen
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
+  anchors: warn
+
+nav:
+  - Home: index.md
+  - Waarom:
+      - Waarom een open API?: waarom.md
+      - Goede voorbeelden: goede-voorbeelden.md
+  - Voorstellen:
+      - voorstellen/index.md
+      - Energie: voorstellen/energie.md
+      - Gemeenten en afval: voorstellen/gemeenten.md
+      - Water: voorstellen/water.md
+      - Supermarkten en winkels: voorstellen/retail.md
+      - Vervoer: voorstellen/vervoer.md
+      - Wonen: voorstellen/wonen.md
+      - Apparaten: voorstellen/apparaten.md
+  - Handreiking: handreiking.md
+  - Juridisch: juridisch.md
+  - Burgerkit:
+      - burgerkit/index.md
+      - Briefsjablonen: burgerkit/sjablonen.md
+      - Tips: burgerkit/tips.md
+      - Tracker: tracker.md
+  - Voorbeelden: voorbeelden.md
+  - English:
+      - en/index.md
+      - Why an open API?: en/why.md
+      - API guidelines: en/guidelines.md
+      - Legal context: en/legal.md
+      - Citizen kit: en/citizen-kit.md
+  - Over: over.md

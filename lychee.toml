@@ -1,0 +1,29 @@
+# Linkcheck (lychee). Sommige officiële sites blokkeren geautomatiseerde clients of geven een
+# JavaScript-controle (202); die links zijn handmatig nagekeken.
+max_concurrency = 8
+max_retries = 3
+timeout = 30
+accept = ["200..=299", "429"]
+user_agent = "Mozilla/5.0 (compatible; open-koppelingen-linkcheck)"
+exclude_path = ["site", "node_modules", "CODE_OF_CONDUCT.md"]
+exclude = [
+  # lokaal, fictief of voorbeelden
+  '^https?://(localhost|127\.0\.0\.1|homeassistant\.local)',
+  '^https?://([a-z0-9-]+\.)?example\.(com|org)',
+  '^https?://<',
+  '^http://MOCK_HOST',
+  # blokkeren bots of tonen een JavaScript-controle (handmatig nagekeken)
+  '^https://wetten\.overheid\.nl/',
+  '^https://www\.autoriteitpersoonsgegevens\.nl/',
+  '^https://eur-lex\.europa\.eu/',
+  '^https://commission\.europa\.eu/',
+  '^https://www\.acm\.nl/',
+  '^https://transparencyplatform\.zendesk\.com/',
+  '^https://www\.liander\.nl/',
+  # vereisen inloggen
+  '^https://github\.com/the-cyberspace/open-koppelingen/(issues/new|security/advisories/new)',
+  # eigen site: bestaat pas na de eerste deploy
+  '^https://the-cyberspace\.github\.io/open-koppelingen',
+  # badges
+  '^https://img\.shields\.io/',
+]

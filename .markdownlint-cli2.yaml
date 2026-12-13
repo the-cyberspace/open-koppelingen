@@ -1,0 +1,15 @@
+# Markdown-regels (markdownlint-cli2)
+config:
+  default: true
+  MD013: false          # regellengte: tabellen en links worden lang
+  MD033:
+    allowed_elements: [a, div, small, br]
+  MD036: false          # nadruk als korte kop (bv. "English below") is bewust
+  MD046: false          # MkDocs-admonities gebruiken inspringing
+  MD060: false          # tabelopmaak niet afdwingen
+ignores:
+  - "node_modules/**"
+  - "site/**"
+  - "CODE_OF_CONDUCT.md"
+  - "LICENSE"
+  - "LICENSE-CODE"

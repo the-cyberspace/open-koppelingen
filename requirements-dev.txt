@@ -1,0 +1,7 @@
+# Tests van de voorbeelden (de mock-server zelf heeft niets nodig)
+pytest==9.2.0
+pyyaml==6.0.4
+jsonschema==4.26.0
+referencing==0.37.0
+openapi-spec-validator==0.9.0
+aiohttp==3.14.5

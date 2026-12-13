@@ -1,0 +1,12 @@
+{
+  "domain": "open_koppelingen_voorbeeld",
+  "name": "Open koppelingen (voorbeeld)",
+  "codeowners": ["@the-cyberspace"],
+  "config_flow": true,
+  "documentation": "https://github.com/the-cyberspace/open-koppelingen",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/the-cyberspace/open-koppelingen/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

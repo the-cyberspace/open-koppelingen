@@ -1,0 +1,21 @@
+name: Verbetering / Improvement
+description: Een fout, verouderde informatie of een idee voor tekst, voorbeelden of code.
+title: "[Verbetering] "
+labels: ["verbetering"]
+body:
+  - type: input
+    id: pagina
+    attributes:
+      label: Pagina of bestand
+      placeholder: "docs/handreiking.md"
+  - type: textarea
+    id: wat
+    attributes:
+      label: Wat klopt er niet of kan beter?
+    validations:
+      required: true
+  - type: input
+    id: bron
+    attributes:
+      label: Bron
+      description: Link naar een officiële bron die de verbetering onderbouwt.

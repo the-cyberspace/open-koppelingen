@@ -1,0 +1,643 @@
+openapi: 3.1.0
+info:
+  title: Voorbeeld-API verbruik en tarieven (energieleverancier)
+  version: 1.0.0
+  summary: Example customer API for an energy supplier - usage, tariffs, dynamic prices and webhooks.
+  description: |
+    **Voorbeeld** van een klant-API voor een energieleverancier, gemaakt door het project
+    [open-koppelingen](https://github.com/the-cyberspace/open-koppelingen). Dit is géén bestaande
+    API van een echte organisatie. Gebruik het als startpunt of gespreksstuk.
+
+    Uitgangspunten:
+
+    - De klant geeft zelf toestemming (OAuth 2.0 met PKCE, of een persoonlijke API-sleutel) en kan
+      die op elk moment intrekken.
+    - Alleen lezen, behalve het beheer van de eigen webhooks.
+    - Fouten volgen RFC 9457 (`application/problem+json`).
+    - Elke response bevat de header `API-Version` (NL API Design Rules).
+    - Tijden zijn ISO 8601 / RFC 3339 met tijdzone-offset; bedragen in euro's inclusief btw,
+      tenzij `vat_included` anders zegt.
+
+    *English:* this is an **example** specification, not the API of a real company.
+  contact:
+    name: open-koppelingen (voorbeeld)
+    url: https://github.com/the-cyberspace/open-koppelingen
+    email: api@example.com
+  license:
+    name: MIT
+    identifier: MIT
+servers:
+  - url: https://api.example.com/energy/v1
+    description: |
+      Fictieve productieomgeving. De mock-server uit dit project draait lokaal op
+      http://127.0.0.1:8080/energy/v1 (zie examples/mock-server).
+tags:
+  - name: contract
+    description: Contractgegevens van de klant
+  - name: prijzen
+    description: Tarieven en dynamische prijzen
+  - name: verbruik
+    description: Meetgegevens zoals de leverancier die al toont in de klantomgeving
+  - name: webhooks
+    description: Pushberichten bij wijzigingen
+security:
+  - oauth2: [contract:read, tariffs:read, usage:read]
+  - personalToken: []
+paths:
+  /openapi.json:
+    get:
+      operationId: getOpenApiDocument
+      tags: [contract]
+      summary: Deze specificatie (JSON, zonder sleutel)
+      security: []
+      responses:
+        "200":
+          description: OpenAPI-document. CORS staat open voor alle domeinen.
+          headers:
+            API-Version:
+              $ref: "#/components/headers/API-Version"
+          content:
+            application/json:
+              schema:
+                type: object
+  /contract:
+    get:
+      operationId: getContract
+      tags: [contract]
+      summary: Huidig contract van de klant
+      security:
+        - oauth2: [contract:read]
+        - personalToken: []
+      responses:
+        "200":
+          description: Het actieve contract.
+          headers:
+            API-Version:
+              $ref: "#/components/headers/API-Version"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Contract"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "429":
+          $ref: "#/components/responses/TooManyRequests"
+  /tariffs:
+    get:
+      operationId: getTariffs
+      tags: [prijzen]
+      summary: Contracttarieven en vaste kosten op een datum
+      security:
+        - oauth2: [tariffs:read]
+        - personalToken: []
+      parameters:
+        - $ref: "#/components/parameters/Date"
+      responses:
+        "200":
+          description: Tarieven die op de gevraagde datum gelden.
+          headers:
+            API-Version:
+              $ref: "#/components/headers/API-Version"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Tariffs"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "429":
+          $ref: "#/components/responses/TooManyRequests"
+  /prices:
+    get:
+      operationId: getPrices
+      tags: [prijzen]
+      summary: Dynamische prijzen per interval voor één dag
+      description: |
+        Voor klanten met een dynamisch contract: de all-in prijs per interval (bijvoorbeeld per
+        kwartier). De prijzen voor morgen komen beschikbaar zodra de day-ahead-veiling bekend is;
+        daarvoor bestaat het webhook-event `prices.published`.
+      security:
+        - oauth2: [tariffs:read]
+        - personalToken: []
+      parameters:
+        - $ref: "#/components/parameters/Date"
+        - name: commodity
+          in: query
+          required: false
+          schema:
+            $ref: "#/components/schemas/Commodity"
+      responses:
+        "200":
+          description: Prijsreeks voor de gevraagde dag.
+          headers:
+            API-Version:
+              $ref: "#/components/headers/API-Version"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/PriceSeries"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "404":
+          $ref: "#/components/responses/NotFound"
+        "429":
+          $ref: "#/components/responses/TooManyRequests"
+  /usage:
+    get:
+      operationId: getUsage
+      tags: [verbruik]
+      summary: Verbruik en teruglevering per uur of per dag
+      security:
+        - oauth2: [usage:read]
+        - personalToken: []
+      parameters:
+        - name: from
+          in: query
+          required: true
+          description: Eerste dag (inclusief), YYYY-MM-DD.
+          schema:
+            type: string
+            format: date
+          example: "2026-12-01"
+        - name: to
+          in: query
+          required: true
+          description: Laatste dag (inclusief), YYYY-MM-DD. Maximaal 31 dagen na `from`.
+          schema:
+            type: string
+            format: date
+          example: "2026-12-07"
+        - name: resolution
+          in: query
+          required: false
+          schema:
+            type: string
+            enum: [hour, day]
+            default: day
+        - name: commodity
+          in: query
+          required: false
+          schema:
+            $ref: "#/components/schemas/Commodity"
+      responses:
+        "200":
+          description: Meetreeks.
+          headers:
+            API-Version:
+              $ref: "#/components/headers/API-Version"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/UsageSeries"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "429":
+          $ref: "#/components/responses/TooManyRequests"
+  /webhooks:
+    get:
+      operationId: listWebhooks
+      tags: [webhooks]
+      summary: Eigen webhook-abonnementen tonen
+      security:
+        - oauth2: [webhooks:manage]
+        - personalToken: []
+      responses:
+        "200":
+          description: Lijst met abonnementen (zonder geheim).
+          headers:
+            API-Version:
+              $ref: "#/components/headers/API-Version"
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [webhooks]
+                properties:
+                  webhooks:
+                    type: array
+                    items:
+                      $ref: "#/components/schemas/WebhookSubscription"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+    post:
+      operationId: createWebhook
+      tags: [webhooks]
+      summary: Webhook-abonnement aanmaken
+      security:
+        - oauth2: [webhooks:manage]
+        - personalToken: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/WebhookRequest"
+      responses:
+        "201":
+          description: |
+            Abonnement aangemaakt. Het geheim (`secret`) wordt alleen nu getoond; bewaar het om de
+            handtekening van berichten te controleren.
+          headers:
+            API-Version:
+              $ref: "#/components/headers/API-Version"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WebhookCreated"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+  /webhooks/{webhookId}:
+    delete:
+      operationId: deleteWebhook
+      tags: [webhooks]
+      summary: Webhook-abonnement verwijderen
+      security:
+        - oauth2: [webhooks:manage]
+        - personalToken: []
+      parameters:
+        - name: webhookId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "204":
+          description: Verwijderd.
+          headers:
+            API-Version:
+              $ref: "#/components/headers/API-Version"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "404":
+          $ref: "#/components/responses/NotFound"
+webhooks:
+  tariffsChanged:
+    post:
+      operationId: onTariffsChanged
+      summary: Tarieven van de klant zijn gewijzigd
+      description: |
+        Wordt verstuurd zodra nieuwe contracttarieven bekend zijn (bijvoorbeeld bij een
+        tariefwijziging per 1 januari). Ondertekend volgens Standard Webhooks
+        (headers `webhook-id`, `webhook-timestamp`, `webhook-signature`).
+      parameters:
+        - $ref: "#/components/parameters/WebhookId"
+        - $ref: "#/components/parameters/WebhookTimestamp"
+        - $ref: "#/components/parameters/WebhookSignature"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/Event"
+      responses:
+        "2XX":
+          description: Ontvangst bevestigd. Bij een andere status probeert de afzender het later opnieuw.
+  pricesPublished:
+    post:
+      operationId: onPricesPublished
+      summary: Dynamische prijzen voor een nieuwe dag zijn beschikbaar
+      parameters:
+        - $ref: "#/components/parameters/WebhookId"
+        - $ref: "#/components/parameters/WebhookTimestamp"
+        - $ref: "#/components/parameters/WebhookSignature"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/Event"
+      responses:
+        "2XX":
+          description: Ontvangst bevestigd.
+components:
+  securitySchemes:
+    oauth2:
+      type: oauth2
+      description: |
+        Toestemming per klant via OAuth 2.0 Authorization Code met PKCE. De klant ziet welke
+        gegevens (scopes) hij deelt en kan de toestemming later intrekken in de klantomgeving.
+      flows:
+        authorizationCode:
+          authorizationUrl: https://login.example.com/oauth2/authorize
+          tokenUrl: https://login.example.com/oauth2/token
+          refreshUrl: https://login.example.com/oauth2/token
+          scopes:
+            contract:read: Contractgegevens lezen
+            tariffs:read: Tarieven en prijzen lezen
+            usage:read: Verbruik lezen
+            webhooks:manage: Eigen webhooks beheren
+    personalToken:
+      type: http
+      scheme: bearer
+      description: |
+        Persoonlijke API-sleutel die de klant zelf aanmaakt en intrekt in de klantomgeving
+        (handig voor thuisgebruik, zoals Home Assistant). In de mock-server: `demo-token`.
+  headers:
+    API-Version:
+      description: Volledige versie van de API (NL API Design Rules).
+      schema:
+        type: string
+      example: 1.0.0
+    Retry-After:
+      description: Aantal seconden wachten voor een nieuwe poging.
+      schema:
+        type: integer
+  parameters:
+    Date:
+      name: date
+      in: query
+      required: false
+      description: Datum (YYYY-MM-DD) in de tijdzone Europe/Amsterdam. Standaard vandaag.
+      schema:
+        type: string
+        format: date
+      example: "2026-12-13"
+    WebhookId:
+      name: webhook-id
+      in: header
+      required: true
+      description: Uniek bericht-ID (gebruik het om dubbele berichten te negeren).
+      schema:
+        type: string
+    WebhookTimestamp:
+      name: webhook-timestamp
+      in: header
+      required: true
+      description: Unix-tijd in seconden waarop het bericht is ondertekend.
+      schema:
+        type: string
+    WebhookSignature:
+      name: webhook-signature
+      in: header
+      required: true
+      description: '`v1,<base64 HMAC-SHA256 over "id.timestamp.body">`'
+      schema:
+        type: string
+  responses:
+    BadRequest:
+      description: Ongeldige invoer.
+      headers:
+        API-Version:
+          $ref: "#/components/headers/API-Version"
+      content:
+        application/problem+json:
+          schema:
+            $ref: "#/components/schemas/Problem"
+    Unauthorized:
+      description: Geen of ongeldige toegangssleutel.
+      headers:
+        API-Version:
+          $ref: "#/components/headers/API-Version"
+      content:
+        application/problem+json:
+          schema:
+            $ref: "#/components/schemas/Problem"
+    NotFound:
+      description: Niet gevonden.
+      headers:
+        API-Version:
+          $ref: "#/components/headers/API-Version"
+      content:
+        application/problem+json:
+          schema:
+            $ref: "#/components/schemas/Problem"
+    TooManyRequests:
+      description: Te veel verzoeken; wacht het aantal seconden uit `Retry-After`.
+      headers:
+        API-Version:
+          $ref: "#/components/headers/API-Version"
+        Retry-After:
+          $ref: "#/components/headers/Retry-After"
+      content:
+        application/problem+json:
+          schema:
+            $ref: "#/components/schemas/Problem"
+  schemas:
+    Commodity:
+      type: string
+      enum: [electricity, gas]
+      default: electricity
+    Money:
+      type: object
+      required: [amount, currency]
+      properties:
+        amount:
+          type: number
+          description: Bedrag in de valuta, inclusief btw.
+          examples: [142.0]
+        currency:
+          type: string
+          const: EUR
+    Contract:
+      type: object
+      required: [contract_id, product_name, price_type, start_date, monthly_instalment]
+      properties:
+        contract_id:
+          type: string
+          examples: [C-000123]
+        product_name:
+          type: string
+          examples: [Vast 1 jaar]
+        price_type:
+          type: string
+          enum: [fixed, variable, dynamic]
+        start_date:
+          type: string
+          format: date
+        end_date:
+          type: [string, "null"]
+          format: date
+          description: Leeg bij een contract voor onbepaalde tijd.
+        monthly_instalment:
+          $ref: "#/components/schemas/Money"
+        commodities:
+          type: array
+          items:
+            $ref: "#/components/schemas/Commodity"
+    TariffComponent:
+      type: object
+      required: [component, commodity, unit, amount]
+      properties:
+        component:
+          type: string
+          description: Soort kosten.
+          enum: [delivery, feed_in, energy_tax, fixed_supply, grid_operator, discount]
+        commodity:
+          $ref: "#/components/schemas/Commodity"
+        unit:
+          type: string
+          enum: [EUR/kWh, EUR/m3, EUR/month, EUR/day]
+        amount:
+          type: number
+        vat_included:
+          type: boolean
+          default: true
+    Tariffs:
+      type: object
+      required: [valid_on, currency, components]
+      properties:
+        valid_on:
+          type: string
+          format: date
+        currency:
+          type: string
+          const: EUR
+        components:
+          type: array
+          items:
+            $ref: "#/components/schemas/TariffComponent"
+    PricePoint:
+      type: object
+      required: [start, end, price]
+      properties:
+        start:
+          type: string
+          format: date-time
+        end:
+          type: string
+          format: date-time
+        price:
+          type: number
+          description: All-in prijs per eenheid, inclusief btw en energiebelasting.
+    PriceSeries:
+      type: object
+      required: [date, commodity, unit, interval_minutes, vat_included, prices]
+      properties:
+        date:
+          type: string
+          format: date
+        commodity:
+          $ref: "#/components/schemas/Commodity"
+        unit:
+          type: string
+          enum: [EUR/kWh, EUR/m3]
+        interval_minutes:
+          type: integer
+          enum: [15, 60, 1440]
+        vat_included:
+          type: boolean
+        prices:
+          type: array
+          items:
+            $ref: "#/components/schemas/PricePoint"
+    UsagePoint:
+      type: object
+      required: [start, end, consumption]
+      properties:
+        start:
+          type: string
+          format: date-time
+        end:
+          type: string
+          format: date-time
+        consumption:
+          type: number
+          minimum: 0
+        feed_in:
+          type: number
+          minimum: 0
+          description: Teruglevering (alleen stroom).
+    UsageSeries:
+      type: object
+      required: [commodity, unit, resolution, data]
+      properties:
+        commodity:
+          $ref: "#/components/schemas/Commodity"
+        unit:
+          type: string
+          enum: [kWh, m3]
+        resolution:
+          type: string
+          enum: [hour, day]
+        data:
+          type: array
+          items:
+            $ref: "#/components/schemas/UsagePoint"
+    WebhookRequest:
+      type: object
+      required: [url, events]
+      properties:
+        url:
+          type: string
+          format: uri
+          description: HTTPS-adres dat de berichten ontvangt.
+        events:
+          type: array
+          minItems: 1
+          items:
+            $ref: "#/components/schemas/EventType"
+    WebhookSubscription:
+      type: object
+      required: [id, url, events, created_at]
+      properties:
+        id:
+          type: string
+        url:
+          type: string
+          format: uri
+        events:
+          type: array
+          items:
+            $ref: "#/components/schemas/EventType"
+        created_at:
+          type: string
+          format: date-time
+    WebhookCreated:
+      type: object
+      allOf:
+        - $ref: "#/components/schemas/WebhookSubscription"
+        - type: object
+          required: [secret]
+          properties:
+            secret:
+              type: string
+              description: Geheim in Standard Webhooks-formaat (`whsec_...`).
+    EventType:
+      type: string
+      enum: [tariffs.changed, prices.published]
+    Event:
+      type: object
+      required: [id, type, created_at, data]
+      properties:
+        id:
+          type: string
+        type:
+          $ref: "#/components/schemas/EventType"
+        created_at:
+          type: string
+          format: date-time
+        data:
+          type: object
+          description: Verwijzing naar de gewijzigde gegevens; haal details op via de API.
+          properties:
+            date:
+              type: string
+              format: date
+            valid_from:
+              type: string
+              format: date
+    Problem:
+      type: object
+      description: Foutbericht volgens RFC 9457.
+      required: [title, status, detail]
+      properties:
+        type:
+          type: string
+          format: uri-reference
+          default: about:blank
+        title:
+          type: string
+        status:
+          type: integer
+        detail:
+          type: string
+        instance:
+          type: string
+          format: uri-reference

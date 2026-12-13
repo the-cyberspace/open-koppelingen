@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Verbinden met de API",
+        "description": "Vul het adres van de API en je persoonlijke sleutel in. Die maak en trek je in via de klantomgeving van de organisatie.",
+        "data": {
+          "base_url": "API-adres",
+          "token": "Persoonlijke sleutel"
+        },
+        "data_description": {
+          "base_url": "Bijvoorbeeld http://127.0.0.1:8080/energy/v1 voor de mock-server.",
+          "token": "In de mock-server: demo-token."
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Sleutel geweigerd.",
+      "cannot_connect": "Kan geen verbinding maken."
+    },
+    "abort": {
+      "already_configured": "Dit contract is al ingesteld."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "price_now": {
+        "name": "Stroomprijs nu"
+      },
+      "delivery_tariff": {
+        "name": "Leveringstarief stroom"
+      },
+      "monthly_instalment": {
+        "name": "Termijnbedrag"
+      }
+    }
+  }
+}

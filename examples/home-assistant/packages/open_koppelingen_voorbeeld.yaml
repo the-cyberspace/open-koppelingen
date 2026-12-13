@@ -1,0 +1,183 @@
+# Home Assistant-package: voorbeeld van open koppelingen (open-koppelingen)
+#
+# Werkt tegen de mock-server uit examples/mock-server. Zet dit bestand in
+# <config>/packages/ en zorg dat configuration.yaml packages laadt:
+#
+#   homeassistant:
+#     packages: !include_dir_named packages
+#
+# Vervang MOCK_HOST door het adres van de computer waarop de mock-server draait
+# (bijvoorbeeld 192.0.2.10:8080) en zet de sleutel in secrets.yaml:
+#
+#   open_koppelingen_token: "Bearer demo-token"
+#
+# Alle data uit de mock-server is verzonnen.
+
+# REST-sensoren: halen periodiek JSON op bij de API
+rest:
+  # Dynamische prijzen van vandaag (per kwartier), als attribuut bewaard
+  - resource: http://MOCK_HOST/energy/v1/prices
+    headers:
+      Authorization: !secret open_koppelingen_token
+    scan_interval: 900
+    sensor:
+      - name: "Voorbeeld prijzen vandaag"
+        unique_id: open_koppelingen_voorbeeld_prices_today
+        icon: mdi:chart-line
+        # Status = de datum; de prijzen zelf staan in het attribuut 'prices'
+        value_template: "{{ value_json.date }}"
+        json_attributes:
+          - prices
+          - interval_minutes
+          - unit
+
+  # Contracttarieven: leveringstarief stroom als losse sensor
+  - resource: http://MOCK_HOST/energy/v1/tariffs
+    headers:
+      Authorization: !secret open_koppelingen_token
+    scan_interval: 21600
+    sensor:
+      - name: "Voorbeeld leveringstarief stroom"
+        unique_id: open_koppelingen_voorbeeld_delivery_tariff
+        unit_of_measurement: "EUR/kWh"
+        icon: mdi:cash
+        value_template: >-
+          {{ (value_json.components
+              | selectattr('component', 'eq', 'delivery')
+              | selectattr('commodity', 'eq', 'electricity')
+              | map(attribute='amount') | first) }}
+
+  # Verbruik van gisteren (dagtotaal); de datum wordt per keer berekend
+  - resource_template: >-
+      http://MOCK_HOST/energy/v1/usage?resolution=day&from={{ (now() - timedelta(days=1)).date() }}&to={{ (now() - timedelta(days=1)).date() }}
+    headers:
+      Authorization: !secret open_koppelingen_token
+    scan_interval: 3600
+    sensor:
+      - name: "Voorbeeld stroomverbruik gisteren"
+        unique_id: open_koppelingen_voorbeeld_usage_yesterday
+        unit_of_measurement: "kWh"
+        device_class: energy
+        value_template: "{{ value_json.data[0].consumption }}"
+      - name: "Voorbeeld teruglevering gisteren"
+        unique_id: open_koppelingen_voorbeeld_feed_in_yesterday
+        unit_of_measurement: "kWh"
+        device_class: energy
+        value_template: "{{ value_json.data[0].feed_in }}"
+
+  # Afvalkalender (open data, geen sleutel): fictieve postcode 1234AB
+  - resource: http://MOCK_HOST/waste/v1/collections?postalCode=1234AB&houseNumber=1
+    scan_interval: 21600
+    sensor:
+      - name: "Voorbeeld volgende afvalophaling"
+        unique_id: open_koppelingen_voorbeeld_next_collection
+        device_class: date
+        icon: mdi:trash-can
+        # Eerste ophaaldag vanaf vandaag; de hele lijst staat in 'collections'
+        value_template: "{{ value_json.collections[0].date if value_json.collections else none }}"
+        json_attributes:
+          - collections
+
+# Template-sensoren: rekenen met de opgehaalde data
+template:
+  - sensor:
+      # Actuele prijs: zoekt het kwartier waarin 'nu' valt (rekent elke minuut opnieuw)
+      - name: "Voorbeeld stroomprijs nu"
+        unique_id: open_koppelingen_voorbeeld_price_now
+        unit_of_measurement: "EUR/kWh"
+        icon: mdi:flash
+        state: >-
+          {% set prices = state_attr('sensor.voorbeeld_prijzen_vandaag', 'prices') or [] %}
+          {% set ns = namespace(price=none) %}
+          {% for p in prices %}
+            {% if as_datetime(p.start) <= now() < as_datetime(p.end) %}
+              {% set ns.price = p.price %}
+            {% endif %}
+          {% endfor %}
+          {{ ns.price }}
+        availability: "{{ state_attr('sensor.voorbeeld_prijzen_vandaag', 'prices') is not none }}"
+
+      # Goedkoopste kwartier van vandaag, als leesbare tijd (bv. "13:00–13:15")
+      - name: "Voorbeeld goedkoopste kwartier"
+        unique_id: open_koppelingen_voorbeeld_cheapest_slot
+        icon: mdi:clock-check
+        state: >-
+          {% set prices = state_attr('sensor.voorbeeld_prijzen_vandaag', 'prices') or [] %}
+          {% if prices %}
+            {% set p = prices | sort(attribute='price') | first %}
+            {{ as_local(as_datetime(p.start)).strftime('%H:%M') }}–{{ as_local(as_datetime(p.end)).strftime('%H:%M') }}
+          {% else %}
+            {{ none }}
+          {% endif %}
+        attributes:
+          # Prijs in dat kwartier
+          price: >-
+            {% set prices = state_attr('sensor.voorbeeld_prijzen_vandaag', 'prices') or [] %}
+            {{ (prices | sort(attribute='price') | first).price if prices else none }}
+
+      # Wat moet er morgen aan de weg? (leeg = niets)
+      - name: "Voorbeeld afval morgen"
+        unique_id: open_koppelingen_voorbeeld_waste_tomorrow
+        icon: mdi:delete-clock
+        state: >-
+          {% set morgen = (now() + timedelta(days=1)).date() | string %}
+          {% set items = state_attr('sensor.voorbeeld_volgende_afvalophaling', 'collections') or [] %}
+          {% set namen = {'gft': 'GFT', 'restafval': 'Restafval', 'pmd': 'PMD', 'papier': 'Papier'} %}
+          {% set ns = namespace(soorten=[]) %}
+          {% for c in items if c.date == morgen %}
+            {% set ns.soorten = ns.soorten + [namen.get(c.waste_type, c.waste_type)] %}
+          {% endfor %}
+          {{ ns.soorten | join(', ') if ns.soorten else 'niets' }}
+
+      # Soort afval bij de eerstvolgende ophaling
+      - name: "Voorbeeld volgende afvalsoort"
+        unique_id: open_koppelingen_voorbeeld_next_waste_type
+        icon: mdi:recycle
+        state: >-
+          {% set items = state_attr('sensor.voorbeeld_volgende_afvalophaling', 'collections') or [] %}
+          {% set namen = {'gft': 'GFT', 'restafval': 'Restafval', 'pmd': 'PMD', 'papier': 'Papier'} %}
+          {% if items %}
+            {% set ns = namespace(soorten=[]) %}
+            {% for c in items if c.date == items[0].date %}
+              {% set ns.soorten = ns.soorten + [namen.get(c.waste_type, c.waste_type)] %}
+            {% endfor %}
+            {{ ns.soorten | join(', ') }}
+          {% else %}
+            onbekend
+          {% endif %}
+
+# Automatiseringen
+automation:
+  # Herinnering de avond voor de ophaaldag
+  - id: open_koppelingen_voorbeeld_afval_herinnering
+    alias: "Voorbeeld: afval aan de weg zetten"
+    triggers:
+      - trigger: time
+        at: "19:00:00"
+    conditions:
+      - condition: template
+        value_template: "{{ states('sensor.voorbeeld_afval_morgen') not in ['niets', 'unknown', 'unavailable'] }}"
+    actions:
+      - action: persistent_notification.create
+        data:
+          title: "Afval aan de weg zetten"
+          message: "Morgen wordt opgehaald: {{ states('sensor.voorbeeld_afval_morgen') }}."
+
+  # Webhook: de API meldt nieuwe prijzen, dan direct opnieuw ophalen
+  # (bij een echte organisatie: laat een ontvanger eerst de handtekening controleren,
+  # zie examples/webhook/ontvanger.py)
+  - id: open_koppelingen_voorbeeld_webhook_prijzen
+    alias: "Voorbeeld: nieuwe prijzen via webhook"
+    triggers:
+      - trigger: webhook
+        webhook_id: open-koppelingen-demo
+        allowed_methods:
+          - POST
+        local_only: true
+    conditions:
+      - condition: template
+        value_template: "{{ trigger.json.type == 'prices.published' }}"
+    actions:
+      - action: homeassistant.update_entity
+        target:
+          entity_id: sensor.voorbeeld_prijzen_vandaag

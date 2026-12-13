@@ -1,0 +1,416 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Voorbeeld-API afvalkalender (gemeente of inzamelaar)",
+    "version": "1.0.0",
+    "summary": "Example open-data API for household waste collection dates.",
+    "description": "**Voorbeeld** van een open-data-API voor de afvalkalender, gemaakt door het project\n[open-koppelingen](https://github.com/the-cyberspace/open-koppelingen). Dit is géén bestaande\nAPI van een echte gemeente of inzamelaar.\n\nUitgangspunten:\n\n- Open data: geen sleutel nodig, geen persoonsgegevens (alleen postcode + huisnummer als\n  zoekvraag, die niet wordt opgeslagen).\n- Zowel JSON (voor apps en Home Assistant) als iCalendar (RFC 5545, voor elke agenda-app).\n- Wijzigingen rond feestdagen staan gewoon in de data, met een toelichting.\n- Fouten volgen RFC 9457 (`application/problem+json`).\n\n*English:* this is an **example** specification, not the API of a real municipality.\n",
+    "contact": {
+      "name": "open-koppelingen (voorbeeld)",
+      "url": "https://github.com/the-cyberspace/open-koppelingen",
+      "email": "api@example.com"
+    },
+    "license": {
+      "name": "CC0-1.0 (data) / MIT (specificatie)",
+      "identifier": "CC0-1.0"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://api.example.com/waste/v1",
+      "description": "Fictieve productieomgeving. De mock-server uit dit project draait lokaal op\nhttp://127.0.0.1:8080/waste/v1 (zie examples/mock-server).\n"
+    }
+  ],
+  "tags": [
+    {
+      "name": "afval",
+      "description": "Afvalsoorten en ophaaldagen"
+    }
+  ],
+  "security": [],
+  "paths": {
+    "/openapi.json": {
+      "get": {
+        "operationId": "getOpenApiDocument",
+        "tags": [
+          "afval"
+        ],
+        "summary": "Deze specificatie (JSON)",
+        "responses": {
+          "200": {
+            "description": "OpenAPI-document. CORS staat open voor alle domeinen.",
+            "headers": {
+              "API-Version": {
+                "$ref": "#/components/headers/API-Version"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/waste-types": {
+      "get": {
+        "operationId": "listWasteTypes",
+        "tags": [
+          "afval"
+        ],
+        "summary": "Alle afvalsoorten (fracties)",
+        "responses": {
+          "200": {
+            "description": "Lijst met afvalsoorten.",
+            "headers": {
+              "API-Version": {
+                "$ref": "#/components/headers/API-Version"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "waste_types"
+                  ],
+                  "properties": {
+                    "waste_types": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/WasteType"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/collections": {
+      "get": {
+        "operationId": "listCollections",
+        "tags": [
+          "afval"
+        ],
+        "summary": "Ophaaldagen voor een adres (JSON)",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PostalCode"
+          },
+          {
+            "$ref": "#/components/parameters/HouseNumber"
+          },
+          {
+            "$ref": "#/components/parameters/HouseNumberSuffix"
+          },
+          {
+            "$ref": "#/components/parameters/From"
+          },
+          {
+            "$ref": "#/components/parameters/To"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Ophaaldagen in de gevraagde periode, gesorteerd op datum.",
+            "headers": {
+              "API-Version": {
+                "$ref": "#/components/headers/API-Version"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CollectionList"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          }
+        }
+      }
+    },
+    "/collection-calendar": {
+      "get": {
+        "operationId": "getCollectionsCalendar",
+        "tags": [
+          "afval"
+        ],
+        "summary": "Ophaaldagen voor een adres (iCalendar)",
+        "description": "Abonneer hierop in een agenda-app of in Home Assistant (Remote Calendar).",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PostalCode"
+          },
+          {
+            "$ref": "#/components/parameters/HouseNumber"
+          },
+          {
+            "$ref": "#/components/parameters/HouseNumberSuffix"
+          },
+          {
+            "$ref": "#/components/parameters/From"
+          },
+          {
+            "$ref": "#/components/parameters/To"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Agenda met één hele-dag-afspraak per ophaalmoment.",
+            "headers": {
+              "API-Version": {
+                "$ref": "#/components/headers/API-Version"
+              }
+            },
+            "content": {
+              "text/calendar": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "headers": {
+      "API-Version": {
+        "description": "Volledige versie van de API (NL API Design Rules).",
+        "schema": {
+          "type": "string"
+        },
+        "example": "1.0.0"
+      }
+    },
+    "parameters": {
+      "PostalCode": {
+        "name": "postalCode",
+        "in": "query",
+        "required": true,
+        "description": "Postcode zonder spatie, hoofdletters.",
+        "schema": {
+          "type": "string",
+          "pattern": "^[1-9][0-9]{3}[A-Z]{2}$"
+        },
+        "example": "1234AB"
+      },
+      "HouseNumber": {
+        "name": "houseNumber",
+        "in": "query",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "example": 1
+      },
+      "HouseNumberSuffix": {
+        "name": "houseNumberSuffix",
+        "in": "query",
+        "required": false,
+        "schema": {
+          "type": "string",
+          "maxLength": 4
+        }
+      },
+      "From": {
+        "name": "from",
+        "in": "query",
+        "required": false,
+        "description": "Eerste dag (inclusief). Standaard vandaag.",
+        "schema": {
+          "type": "string",
+          "format": "date"
+        }
+      },
+      "To": {
+        "name": "to",
+        "in": "query",
+        "required": false,
+        "description": "Laatste dag (inclusief). Standaard `from` + 8 weken, maximaal 1 jaar.",
+        "schema": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "responses": {
+      "BadRequest": {
+        "description": "Ongeldige invoer.",
+        "headers": {
+          "API-Version": {
+            "$ref": "#/components/headers/API-Version"
+          }
+        },
+        "content": {
+          "application/problem+json": {
+            "schema": {
+              "$ref": "#/components/schemas/Problem"
+            }
+          }
+        }
+      },
+      "NotFound": {
+        "description": "Adres niet gevonden in het inzamelgebied.",
+        "headers": {
+          "API-Version": {
+            "$ref": "#/components/headers/API-Version"
+          }
+        },
+        "content": {
+          "application/problem+json": {
+            "schema": {
+              "$ref": "#/components/schemas/Problem"
+            }
+          }
+        }
+      }
+    },
+    "schemas": {
+      "WasteType": {
+        "type": "object",
+        "required": [
+          "id",
+          "name_nl",
+          "name_en"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "examples": [
+              "gft"
+            ]
+          },
+          "name_nl": {
+            "type": "string",
+            "examples": [
+              "Groente-",
+              "fruit- en tuinafval"
+            ]
+          },
+          "name_en": {
+            "type": "string",
+            "examples": [
+              "Organic waste"
+            ]
+          },
+          "container_colour": {
+            "type": "string",
+            "examples": [
+              "green"
+            ]
+          }
+        }
+      },
+      "Collection": {
+        "type": "object",
+        "required": [
+          "date",
+          "waste_type"
+        ],
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "waste_type": {
+            "type": "string",
+            "description": "Verwijst naar `WasteType.id`."
+          },
+          "note": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Toelichting, bijvoorbeeld een verschoven dag door een feestdag."
+          }
+        }
+      },
+      "CollectionList": {
+        "type": "object",
+        "required": [
+          "address",
+          "collections"
+        ],
+        "properties": {
+          "address": {
+            "type": "object",
+            "required": [
+              "postal_code",
+              "house_number"
+            ],
+            "properties": {
+              "postal_code": {
+                "type": "string"
+              },
+              "house_number": {
+                "type": "integer"
+              },
+              "house_number_suffix": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          },
+          "collections": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Collection"
+            }
+          }
+        }
+      },
+      "Problem": {
+        "type": "object",
+        "description": "Foutbericht volgens RFC 9457.",
+        "required": [
+          "title",
+          "status",
+          "detail"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "format": "uri-reference",
+            "default": "about:blank"
+          },
+          "title": {
+            "type": "string"
+          },
+          "status": {
+            "type": "integer"
+          },
+          "detail": {
+            "type": "string"
+          },
+          "instance": {
+            "type": "string",
+            "format": "uri-reference"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,104 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 5 * * 1"   # wekelijks: links en externe tools opnieuw controleren
+
+permissions:
+  contents: read
+
+jobs:
+  markdown:
+    name: Markdown-lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: DavidAnson/markdownlint-cli2-action@v20
+        with:
+          globs: "**/*.md"
+
+  links:
+    name: Linkcheck
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          args: --config lychee.toml --no-progress "**/*.md"
+          fail: true
+
+  docs:
+    name: Website bouwen (strict)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements-docs.txt
+      - run: mkdocs build --strict
+        env:
+          NO_MKDOCS_2_WARNING: "1"
+
+  openapi:
+    name: OpenAPI-validatie
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Spectral
+        run: npx --yes @stoplight/spectral-cli@6 lint --fail-severity error examples/openapi/*.openapi.yaml
+      - name: NL API Design Rules (ADR-checker van developer.overheid.nl)
+        run: |
+          for f in examples/openapi/*.openapi.json; do
+            echo "== $f"
+            npx --yes @developer-overheid-nl/don-checker@latest validate --standard adr --input "$f"
+          done
+
+  tests:
+    name: Tests (Python ${{ matrix.python }})
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install -r requirements-dev.txt
+      - run: pytest
+
+  hassfest:
+    name: hassfest (voorbeeld-integratie)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: hassfest
+        run: |
+          docker run --rm \
+            -v "$PWD/examples/home-assistant/custom_components:/github/workspace/custom_components:ro" \
+            ghcr.io/home-assistant/hassfest
+
+  ha-smoke:
+    name: Rooktest in Home Assistant
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - name: Home Assistant installeren
+        run: |
+          python -m venv .ha
+          .ha/bin/pip install --upgrade pip uv
+          .ha/bin/uv pip install --python .ha/bin/python homeassistant==2026.12.2
+      - name: Rooktest
+        run: .ha/bin/python tests/ha_smoke/run_ha_smoke.py

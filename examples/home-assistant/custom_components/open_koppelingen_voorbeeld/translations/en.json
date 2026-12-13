@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to the API",
+        "description": "Enter the API address and your personal token. You create and revoke it in the organisation's customer portal.",
+        "data": {
+          "base_url": "API address",
+          "token": "Personal token"
+        },
+        "data_description": {
+          "base_url": "For example http://127.0.0.1:8080/energy/v1 for the mock server.",
+          "token": "For the mock server: demo-token."
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid token.",
+      "cannot_connect": "Failed to connect."
+    },
+    "abort": {
+      "already_configured": "This contract is already configured."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "price_now": {
+        "name": "Electricity price now"
+      },
+      "delivery_tariff": {
+        "name": "Electricity delivery tariff"
+      },
+      "monthly_instalment": {
+        "name": "Monthly instalment"
+      }
+    }
+  }
+}

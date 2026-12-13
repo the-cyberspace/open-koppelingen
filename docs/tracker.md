@@ -1,0 +1,38 @@
+# Tracker van verzoeken
+
+Een overzicht van verzoeken om een open koppeling en de reacties daarop. Zo weet iedereen wat er al
+loopt, en kunnen we samen opvolgen.
+
+!!! note "Privacy"
+    We noteren alleen de organisatie, de datum, het kanaal, de status en een korte samenvatting
+    van de reactie. Geen namen van medewerkers of indieners, geen e-mailadressen en geen volledige
+    berichten.
+
+## Lopende verzoeken
+
+| Organisatie | Sector | Datum | Kanaal | Gevraagd | Status | Reactie (samenvatting) |
+|---|---|---|---|---|---|---|
+| Albert Heijn | Supermarkt | 13-12-2026 | E-mail klantenservice | Boodschappenlijst, productinformatie en aanbiedingen via een API | Verstuurd, wacht op reactie | – |
+| Vattenfall | Energieleverancier | 13-12-2026 | E-mail klantenservice | Tarieven, vaste kosten, termijnbedrag en verbruik via een API | Verstuurd, wacht op reactie | – |
+| Buha (afvalinzamelaar) | Afval | 13-12-2026 | E-mail | Afvalkalender als open data (JSON/iCal) | Verstuurd, wacht op reactie | – |
+| Zonneplan | Energieleverancier | 13-12-2026 | E-mail | Compliment en voorstel: openbare, gedocumenteerde API | Verstuurd, wacht op reactie | – |
+
+## Statussen
+
+| Status | Betekenis |
+|---|---|
+| Verstuurd, wacht op reactie | Het verzoek is verstuurd |
+| Ontvangst bevestigd | Standaardantwoord of bevestiging ontvangen |
+| In behandeling | De organisatie kijkt ernaar of heeft het doorgezet |
+| Positief / gepland | De organisatie gaat iets doen of heeft een plan |
+| Beschikbaar | Er is een API of open dataset; zie ook [goede voorbeelden](goede-voorbeelden.md) |
+| Afgewezen (voorlopig) | Nu niet; met de reden als die gegeven is |
+
+## Zelf iets toevoegen
+
+- **Nieuw verzoek verstuurd?** Open een issue
+  ["Organisatie voorstellen"](https://github.com/the-cyberspace/open-koppelingen/issues/new?template=organisatie-voorstellen.yml)
+  of doe een pull request op deze pagina.
+- **Reactie ontvangen?** Gebruik ["Reactie melden"](https://github.com/the-cyberspace/open-koppelingen/issues/new?template=reactie-melden.yml).
+  Vat de reactie in je eigen woorden samen.
+- Houd de toon feitelijk en vriendelijk, ook bij een afwijzing.

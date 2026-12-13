@@ -1,0 +1,52 @@
+name: Reactie melden / Report a response
+description: Deel (samengevat) de reactie van een organisatie op een verzoek om een open koppeling.
+title: "[Reactie] "
+labels: ["reactie"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Vat de reactie samen in je eigen woorden. **Geen** namen van medewerkers, e-mailadressen, klantnummers of volledige e-mails.
+  - type: input
+    id: organisatie
+    attributes:
+      label: Organisatie
+    validations:
+      required: true
+  - type: input
+    id: datum
+    attributes:
+      label: Datum van de reactie
+      placeholder: "2027-01-10"
+    validations:
+      required: true
+  - type: dropdown
+    id: status
+    attributes:
+      label: Status
+      options:
+        - Ontvangst bevestigd
+        - In behandeling
+        - Positief / gepland
+        - Beschikbaar
+        - Afgewezen (voorlopig)
+    validations:
+      required: true
+  - type: textarea
+    id: samenvatting
+    attributes:
+      label: Samenvatting van de reactie
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Openbare link (optioneel)
+      description: Bijvoorbeeld een aangekondigd ontwikkelaarsportaal.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: Ik heb geen persoonsgegevens opgenomen en citeer geen volledige e-mails.
+          required: true
