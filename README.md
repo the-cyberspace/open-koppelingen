@@ -87,6 +87,12 @@ to the text or the examples. Read [CONTRIBUTING.md](CONTRIBUTING.md) and the
 [Code of Conduct](CODE_OF_CONDUCT.md). Tone: positive, inviting and factual. Issues and pull
 requests are welcome in English or Dutch.
 
+## Support this project
+
+⭐ If this project is useful to you, please give it a star on GitHub. It helps other people find it,
+and it keeps me motivated to keep improving it. Bug reports, ideas and pull requests are just as
+welcome: open an issue or a discussion.
+
 ## Licence
 
 - **Content** (texts, templates, images): [CC BY 4.0](LICENSE). You may reuse everything, also in
