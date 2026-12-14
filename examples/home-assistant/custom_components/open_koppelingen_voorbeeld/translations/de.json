@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Mit der API verbinden",
+        "description": "Gib die API-Adresse und dein persönliches Token ein. Du erstellst und widerrufst es im Kundenportal des Anbieters.",
+        "data": {
+          "base_url": "API-Adresse",
+          "token": "Persönliches Token"
+        },
+        "data_description": {
+          "base_url": "Zum Beispiel http://127.0.0.1:8080/energy/v1 für den Mock-Server.",
+          "token": "Für den Mock-Server: demo-token."
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Ungültiges Token.",
+      "cannot_connect": "Verbindung fehlgeschlagen."
+    },
+    "abort": {
+      "already_configured": "Dieser Vertrag ist bereits eingerichtet."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "price_now": {
+        "name": "Strompreis jetzt"
+      },
+      "delivery_tariff": {
+        "name": "Stromtarif Lieferung"
+      },
+      "monthly_instalment": {
+        "name": "Monatlicher Abschlag"
+      }
+    }
+  }
+}

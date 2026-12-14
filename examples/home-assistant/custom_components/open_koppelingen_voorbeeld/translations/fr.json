@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Se connecter à l’API",
+        "description": "Saisissez l’adresse de l’API et votre jeton personnel. Vous le créez et le révoquez dans l’espace client de l’organisation.",
+        "data": {
+          "base_url": "Adresse de l’API",
+          "token": "Jeton personnel"
+        },
+        "data_description": {
+          "base_url": "Par exemple http://127.0.0.1:8080/energy/v1 pour le serveur de démonstration.",
+          "token": "Pour le serveur de démonstration : demo-token."
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Jeton non valide.",
+      "cannot_connect": "Échec de la connexion."
+    },
+    "abort": {
+      "already_configured": "Ce contrat est déjà configuré."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "price_now": {
+        "name": "Prix de l’électricité actuel"
+      },
+      "delivery_tariff": {
+        "name": "Tarif de fourniture d’électricité"
+      },
+      "monthly_instalment": {
+        "name": "Mensualité"
+      }
+    }
+  }
+}
