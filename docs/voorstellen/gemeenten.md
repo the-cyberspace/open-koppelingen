@@ -49,5 +49,10 @@ vragen.
 | Werkzaamheden en afsluitingen | Een andere route plannen |
 | Parkeervergunning en bezoekersparkeren | Bezoek aanmelden vanuit een dashboard |
 
+Voor meldingen openbare ruimte bestaat al open-sourcesoftware met een API:
+[Signalen](https://signalen.org/), ontwikkeld door Amsterdam en gebruikt door meerdere
+gemeenten. Een gemeente die zo'n systeem gebruikt, kan de status van meldingen en een
+overzicht per buurt (zonder persoonsgegevens) relatief eenvoudig openstellen.
+
 Bij persoonlijke data (eigen meldingen, parkeren) gelden dezelfde regels als bij bedrijven:
 toestemming, intrekbaar, alleen het nodige.

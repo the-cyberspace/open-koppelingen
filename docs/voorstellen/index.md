@@ -9,11 +9,11 @@ API eruit kan zien, wat je ermee kunt bouwen en waar je op moet letten voor priv
 | [Energieleveranciers](energie.md#energieleveranciers) | Tarieven, dynamische prijzen, verbruik, termijnbedrag | Persoonlijk (met toestemming) |
 | [Netbeheerders](energie.md#netbeheerders) | Storingen, onderhoud, netcongestie | Open data |
 | [Gemeenten en afvalinzamelaars](gemeenten.md) | Afvalkalender, meldingen openbare ruimte, bekendmakingen | Open data |
-| [Waterbedrijven en waterschappen](water.md) | Waterhardheid, storingen, meetgegevens | Open data |
+| [Waterbedrijven en waterschappen](water.md) | Waterhardheid, storingen, meetgegevens, beregeningsverboden | Open data |
 | [Supermarkten en winkels](retail.md) | Boodschappenlijst, productinformatie, terugroepacties | Persoonlijk + open |
 | [Vervoerders](vervoer.md) | Vertrektijden, storingen, deelfietsen, brandstofprijzen | Open data |
 | [Woningcorporaties](wonen.md) | Reparatieverzoeken, werkzaamheden, installaties | Persoonlijk (met toestemming) |
-| [Fabrikanten van apparaten](apparaten.md) | Lokale API, eigen gegevens, Data Act | Apparaatdata |
+| [Fabrikanten van apparaten](apparaten.md) | Lokale API, hubs en bruggen, open NFC-tags voor filament, Data Act | Apparaatdata |
 
 ## Drie soorten koppelingen
 

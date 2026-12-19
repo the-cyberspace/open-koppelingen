@@ -12,10 +12,10 @@ loopt, en kunnen we samen opvolgen.
 
 | Organisatie | Sector | Datum | Kanaal | Gevraagd | Status | Reactie (samenvatting) |
 |---|---|---|---|---|---|---|
-| Albert Heijn | Supermarkt | 13-12-2026 | E-mail klantenservice | Boodschappenlijst, productinformatie en aanbiedingen via een API | Verstuurd, wacht op reactie | – |
+| Albert Heijn | Supermarkt | 13-12-2026 | E-mail klantenservice | Boodschappenlijst, productinformatie en aanbiedingen via een API | In behandeling | 15-12-2026: doorgestuurd naar het team van de app en digitale ontwikkeling |
 | Vattenfall | Energieleverancier | 13-12-2026 | E-mail klantenservice | Tarieven, vaste kosten, termijnbedrag en verbruik via een API | Verstuurd, wacht op reactie | – |
 | Buha (afvalinzamelaar) | Afval | 13-12-2026 | E-mail | Afvalkalender als open data (JSON/iCal) | Verstuurd, wacht op reactie | – |
-| Zonneplan | Energieleverancier | 13-12-2026 | E-mail | Compliment en voorstel: openbare, gedocumenteerde API | Verstuurd, wacht op reactie | – |
+| Zonneplan | Energieleverancier | 13-12-2026 | E-mail | Compliment en voorstel: openbare, gedocumenteerde API | Afgewezen (voorlopig) | 15-12-2026: nu geen openbare API; bedankt voor het voorstel |
 
 ## Statussen
 

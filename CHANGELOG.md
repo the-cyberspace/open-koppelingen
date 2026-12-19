@@ -6,7 +6,16 @@ All notable changes to this project. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Proposals: water boards (irrigation and water-abstraction bans, works), device hubs and bridges
+  (Matter for every device type, documented local API), and filament and 3D printers (open NFC
+  tags, open product data). Municipalities: Signalen as an example of open-source reporting software.
+
 ### Changed
+
+- Tracker: status of the first round of requests updated (Albert Heijn in progress, Zonneplan no
+  public API for now).
 
 - Everything on GitHub itself is now in English: README (English first, with a link to the Dutch
   website), contributing guide (`CONTRIBUTING.md`, Dutch version in `CONTRIBUTING.nl.md`), security

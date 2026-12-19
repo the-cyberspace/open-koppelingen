@@ -17,12 +17,13 @@ documentation and anyone (with consent where needed) can build on it.
 - **Energy suppliers:** tariffs, dynamic prices, usage, monthly instalment, with customer consent.
 - **Grid operators:** outages and planned maintenance per postcode area, as open data.
 - **Municipalities and waste collectors:** the waste collection calendar per address, as JSON and iCal.
-- **Water utilities and water boards:** water hardness per postcode, outages, measurements.
+- **Water utilities and water boards:** water hardness per postcode, outages, measurements,
+  irrigation and water-abstraction bans.
 - **Supermarkets and retailers:** shopping list, product information, recalls for purchased products.
 - **Transport operators:** departures, disruptions, shared bikes; fuel and charging prices.
 - **Housing associations:** repair request status, planned works, installation data.
-- **Device manufacturers:** a documented **local** API, open standards, and access to the user's
-  own data (EU Data Act).
+- **Device manufacturers:** a documented **local** API, open standards (Matter bridges for every
+  device type, open NFC tags for filament spools), and access to the user's own data (EU Data Act).
 
 The Dutch pages give details per sector: [voorstellen per sector](../voorstellen/index.md), and
 existing good examples: [goede voorbeelden](../goede-voorbeelden.md) (Energy-Charts, KNMI, PDOK,
