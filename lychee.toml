@@ -1,9 +1,13 @@
 # Link check (lychee). Some official sites block automated clients or return a JavaScript
 # challenge (202); those links were checked by hand.
 max_concurrency = 8
-max_retries = 3
-timeout = 30
-accept = ["200..=299", "429"]
+# Slow or busy public APIs (PDOK, Energy-Charts) sometimes time out or answer 503 for a
+# moment; retry with a pause and treat 503 as "up but busy" so CI only fails on real
+# broken links (404, 410, DNS errors and so on).
+max_retries = 4
+retry_wait_time = 5
+timeout = 60
+accept = ["200..=299", "429", "503"]
 user_agent = "Mozilla/5.0 (compatible; open-koppelingen-linkcheck)"
 exclude_path = ["site", "node_modules", "CODE_OF_CONDUCT.md"]
 exclude = [
