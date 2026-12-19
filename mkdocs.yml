@@ -42,14 +42,23 @@ theme:
 extra:
   alternate:
     - name: Nederlands
-      link: /open-koppelingen/
+      link: https://the-cyberspace.github.io/open-koppelingen/
       lang: nl
     - name: English
-      link: /open-koppelingen/en/
+      link: https://the-cyberspace.github.io/open-koppelingen/en/
       lang: en
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/the-cyberspace/open-koppelingen
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/toegankelijkheid.js
+
+hooks:
+  - hooks/sitemap_alternate.py
 
 markdown_extensions:
   - admonition

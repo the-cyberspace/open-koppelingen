@@ -1,0 +1,12 @@
+/* Toegankelijkheid (WCAG AA, Lighthouse) */
+
+/* Links in lopende tekst: onderstreept, zodat ze niet alleen aan de kleur te herkennen zijn. */
+.md-typeset :is(p, li, td, dd, blockquote) a:not(.md-button):not(.headerlink) {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+/* Copyrightregel in de voettekst: genoeg contrast (≥ 4,5:1) op de donkere ondergrond. */
+.md-copyright {
+  color: var(--md-footer-fg-color--light);
+}

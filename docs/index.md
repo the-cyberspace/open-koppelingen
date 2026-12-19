@@ -23,8 +23,8 @@ project. Alle data is fictief.*
 Niemand hoeft daarvoor een website na te bootsen of een app te kraken. De organisatie houdt de
 regie: zij bepaalt wat er in de API staat, en de klant bepaalt met wie hij zijn gegevens deelt.
 
-![Schema: een organisatie biedt een gedocumenteerde open API aan, met toestemming van de klant, webhooks en een open licentie; Home Assistant, apps, onderzoekers en buurtinitiatieven bouwen erop.](images/schema-open-koppelingen-light.png#only-light)
-![Schema: een organisatie biedt een gedocumenteerde open API aan, met toestemming van de klant, webhooks en een open licentie; Home Assistant, apps, onderzoekers en buurtinitiatieven bouwen erop.](images/schema-open-koppelingen-dark.png#only-dark)
+![Schema: een organisatie biedt een gedocumenteerde open API aan, met toestemming van de klant, webhooks en een open licentie; Home Assistant, apps, onderzoekers en buurtinitiatieven bouwen erop.](images/schema-open-koppelingen-light.png#only-light){ width="1200" height="479" }
+![Schema: een organisatie biedt een gedocumenteerde open API aan, met toestemming van de klant, webhooks en een open licentie; Home Assistant, apps, onderzoekers en buurtinitiatieven bouwen erop.](images/schema-open-koppelingen-dark.png#only-dark){ width="1200" height="479" }
 
 ## Waar wil je beginnen?
 
