@@ -910,10 +910,6 @@
     {
      "label": "klipper3d.org",
      "url": "https://www.klipper3d.org/Sponsors.html#klipper-developers"
-    },
-    {
-     "label": "klipper3d.org",
-     "url": "https://www.klipper3d.org/Sponsors.html"
     }
    ],
    "bijdragen": {
@@ -1570,5 +1566,5 @@
   }
  ],
  "bijgewerkt": "2026-12-19",
- "inhoud": "7a3ecab93826"
+ "inhoud": "4e7cd3d24b7c"
 }

@@ -99,7 +99,7 @@ The list is updated automatically. It is also available as a
 | [Crowsnest](https://github.com/mainsail-crew/crowsnest) | GPL-3.0 | [GitHub Sponsors](https://github.com/sponsors/mainsail-crew) | – |
 | [Fluidd](https://github.com/fluidd-core/fluidd) | GPL-3.0 | [GitHub Sponsors](https://github.com/sponsors/fluidd-core) | – |
 | [HelixScreen](https://github.com/prestonbrown/helixscreen) | GPL-3.0 | <small>no sponsor page found</small> | [1 PR](https://github.com/prestonbrown/helixscreen/pulls?q=is%3Apr+author%3Athe-cyberspace) · 1 fixed |
-| [Klipper](https://github.com/Klipper3d/klipper) | GPL-3.0 | [Ko-fi](https://ko-fi.com/koconnor) · [klipper3d.org](https://www.klipper3d.org/Sponsors.html#klipper-developers) · [klipper3d.org](https://www.klipper3d.org/Sponsors.html) | – |
+| [Klipper](https://github.com/Klipper3d/klipper) | GPL-3.0 | [Ko-fi](https://ko-fi.com/koconnor) · [klipper3d.org](https://www.klipper3d.org/Sponsors.html#klipper-developers) | – |
 | [KlipperScreen](https://github.com/KlipperScreen/KlipperScreen) | AGPL-3.0 | [Ko-fi](https://ko-fi.com/alfrix) | – |
 | [Moonraker](https://github.com/Arksine/moonraker) | GPL-3.0 | [Ko-fi](https://ko-fi.com/arksine) | [1 report](https://github.com/Arksine/moonraker/issues?q=is%3Aissue+author%3Athe-cyberspace) |
 | [Obico](https://github.com/TheSpaghettiDetective/obico-server) | AGPL-3.0 | [GitHub Sponsors](https://github.com/sponsors/TheSpaghettiDetective) | – |
