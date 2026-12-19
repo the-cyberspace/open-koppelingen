@@ -16,6 +16,7 @@ loopt, en kunnen we samen opvolgen.
 | Vattenfall | Energieleverancier | 13-12-2026 | E-mail klantenservice | Tarieven, vaste kosten, termijnbedrag en verbruik via een API | Verstuurd, wacht op reactie | – |
 | Buha (afvalinzamelaar) | Afval | 13-12-2026 | E-mail | Afvalkalender als open data (JSON/iCal) | Verstuurd, wacht op reactie | – |
 | Zonneplan | Energieleverancier | 13-12-2026 | E-mail | Compliment en voorstel: openbare, gedocumenteerde API | Afgewezen (voorlopig) | 15-12-2026: nu geen openbare API; bedankt voor het voorstel |
+| Waterschap Rijn en IJssel | Water | 19-12-2026 | E-mail | Waterstanden en neerslag van eigen meetpunten, beregenings- en onttrekkingsverboden per gebied, werkzaamheden en zwemwater/blauwalg als open data | Verstuurd, wacht op reactie | – |
 
 ## Statussen
 
