@@ -1,0 +1,1574 @@
+{
+ "titel": "Open source in gebruik",
+ "licentie": "CC BY 4.0",
+ "bron": "https://github.com/the-cyberspace/open-koppelingen",
+ "categorieen": {
+  "huis": {
+   "nl": "Home Assistant en koppelingen",
+   "en": "Home Assistant and integrations"
+  },
+  "kaart": {
+   "nl": "Dashboardkaarten",
+   "en": "Dashboard cards"
+  },
+  "3d": {
+   "nl": "3D-printen",
+   "en": "3D printing"
+  },
+  "apps": {
+   "nl": "Apps en media",
+   "en": "Apps and media"
+  },
+  "server": {
+   "nl": "Server en beheer",
+   "en": "Server and management"
+  }
+ },
+ "projecten": [
+  {
+   "naam": "112hier",
+   "categorie": "huis",
+   "licentie": "MIT",
+   "link": "https://github.com/boonstraworks/homeassistant-112hier",
+   "steun": [
+    {
+     "label": "Ko-fi",
+     "url": "https://ko-fi.com/112hier"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 4,
+    "meldingen": 4,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/boonstraworks/homeassistant-112hier/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/boonstraworks/homeassistant-112hier/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": [
+     "https://github.com/boonstraworks/homeassistant-112hier/issues/5",
+     "https://github.com/boonstraworks/homeassistant-112hier/issues/4",
+     "https://github.com/boonstraworks/homeassistant-112hier/issues/3",
+     "https://github.com/boonstraworks/homeassistant-112hier/issues/2"
+    ]
+   }
+  },
+  {
+   "naam": "Adaptive Lighting",
+   "categorie": "huis",
+   "licentie": "Apache-2.0",
+   "link": "https://github.com/basnijholt/adaptive-lighting",
+   "steun": [
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/basnijholt"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 2,
+    "meldingen": 1,
+    "prs": 1,
+    "zoeklink_prs": "https://github.com/basnijholt/adaptive-lighting/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 1,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/basnijholt/adaptive-lighting/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": [
+     "https://github.com/basnijholt/adaptive-lighting/issues/1750",
+     "https://github.com/basnijholt/adaptive-lighting/pull/1723"
+    ]
+   }
+  },
+  {
+   "naam": "Aqara FP400",
+   "categorie": "huis",
+   "licentie": "MIT",
+   "link": "https://github.com/RAR/ha-aqara-fp400",
+   "steun": [],
+   "bijdragen": {
+    "aantal": 4,
+    "meldingen": 2,
+    "prs": 2,
+    "zoeklink_prs": "https://github.com/RAR/ha-aqara-fp400/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 4,
+    "bedankt": 1,
+    "zoeklink": "https://github.com/RAR/ha-aqara-fp400/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": [
+     "https://github.com/RAR/ha-aqara-fp400/pull/25",
+     "https://github.com/RAR/ha-aqara-fp400/issues/23",
+     "https://github.com/RAR/ha-aqara-fp400/issues/16",
+     "https://github.com/RAR/ha-aqara-fp400/pull/19"
+    ]
+   }
+  },
+  {
+   "naam": "Bermuda",
+   "categorie": "huis",
+   "licentie": "MIT",
+   "link": "https://github.com/agittins/bermuda",
+   "steun": [
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/agittins"
+    },
+    {
+     "label": "Patreon",
+     "url": "https://patreon.com/AshGittins"
+    },
+    {
+     "label": "Buy Me a Coffee",
+     "url": "https://buymeacoffee.com/AshleyGittins"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 3,
+    "meldingen": 2,
+    "prs": 1,
+    "zoeklink_prs": "https://github.com/agittins/bermuda/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/agittins/bermuda/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": [
+     "https://github.com/agittins/bermuda/issues/929",
+     "https://github.com/agittins/bermuda/pull/921",
+     "https://github.com/agittins/bermuda/issues/907"
+    ]
+   }
+  },
+  {
+   "naam": "Blitzortung",
+   "categorie": "huis",
+   "licentie": "MIT",
+   "link": "https://github.com/mrk-its/homeassistant-blitzortung",
+   "steun": [],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/mrk-its/homeassistant-blitzortung/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/mrk-its/homeassistant-blitzortung/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "Browser Mod",
+   "categorie": "huis",
+   "licentie": "MIT",
+   "link": "https://github.com/thomasloven/hass-browser_mod",
+   "steun": [],
+   "bijdragen": {
+    "aantal": 1,
+    "meldingen": 0,
+    "prs": 1,
+    "zoeklink_prs": "https://github.com/thomasloven/hass-browser_mod/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 1,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/thomasloven/hass-browser_mod/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": [
+     "https://github.com/thomasloven/hass-browser_mod/pull/1439"
+    ]
+   }
+  },
+  {
+   "naam": "ESPHome",
+   "categorie": "huis",
+   "licentie": "MIT + GPL-3.0",
+   "link": "https://github.com/esphome/esphome",
+   "steun": [
+    {
+     "label": "Open Home Foundation",
+     "url": "https://www.openhomefoundation.org"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/esphome/esphome/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/esphome/esphome/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "Flightradar24-integratie",
+   "categorie": "huis",
+   "licentie": "MIT",
+   "link": "https://github.com/AlexandrErohin/home-assistant-flightradar24",
+   "steun": [],
+   "bijdragen": {
+    "aantal": 1,
+    "meldingen": 1,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/AlexandrErohin/home-assistant-flightradar24/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 1,
+    "bedankt": 1,
+    "zoeklink": "https://github.com/AlexandrErohin/home-assistant-flightradar24/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": [
+     "https://github.com/AlexandrErohin/home-assistant-flightradar24/issues/377"
+    ]
+   }
+  },
+  {
+   "naam": "Frigate-integratie",
+   "categorie": "huis",
+   "licentie": "MIT",
+   "link": "https://github.com/blakeblackshear/frigate-hass-integration",
+   "steun": [
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/blakeblackshear"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 3,
+    "meldingen": 2,
+    "prs": 1,
+    "zoeklink_prs": "https://github.com/blakeblackshear/frigate-hass-integration/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 3,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/blakeblackshear/frigate-hass-integration/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": [
+     "https://github.com/blakeblackshear/frigate-hass-integration/pull/1199",
+     "https://github.com/blakeblackshear/frigate-hass-integration/issues/1198",
+     "https://github.com/blakeblackshear/frigate-hass-integration/issues/1177"
+    ]
+   }
+  },
+  {
+   "naam": "HACS",
+   "categorie": "huis",
+   "licentie": "MIT",
+   "link": "https://github.com/hacs/integration",
+   "steun": [
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/ludeeus"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/hacs/integration/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/hacs/integration/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "Home Assistant",
+   "categorie": "huis",
+   "licentie": "Apache-2.0",
+   "link": "https://github.com/home-assistant/core",
+   "steun": [
+    {
+     "label": "Open Home Foundation",
+     "url": "https://www.openhomefoundation.org"
+    },
+    {
+     "label": "Nabu Casa",
+     "url": "https://www.nabucasa.com"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 42,
+    "meldingen": 37,
+    "prs": 5,
+    "zoeklink_prs": "https://github.com/home-assistant/core/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 21,
+    "bedankt": 1,
+    "zoeklink": "https://github.com/home-assistant/core/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": [
+     "https://github.com/home-assistant/core/issues/198379",
+     "https://github.com/home-assistant/core/issues/198231",
+     "https://github.com/home-assistant/core/issues/198081",
+     "https://github.com/home-assistant/core/pull/197909",
+     "https://github.com/home-assistant/core/issues/197908",
+     "https://github.com/home-assistant/core/pull/197887",
+     "https://github.com/home-assistant/core/pull/197648",
+     "https://github.com/home-assistant/core/issues/197453",
+     "https://github.com/home-assistant/core/issues/197175",
+     "https://github.com/home-assistant/core/issues/196882",
+     "https://github.com/home-assistant/core/issues/196849",
+     "https://github.com/home-assistant/core/issues/196848",
+     "https://github.com/home-assistant/core/issues/196847",
+     "https://github.com/home-assistant/core/issues/196846",
+     "https://github.com/home-assistant/core/issues/196842",
+     "https://github.com/home-assistant/core/issues/195378",
+     "https://github.com/home-assistant/core/issues/195164",
+     "https://github.com/home-assistant/core/issues/195162",
+     "https://github.com/home-assistant/core/issues/194037",
+     "https://github.com/home-assistant/core/pull/197886",
+     "https://github.com/home-assistant/core/issues/197875",
+     "https://github.com/home-assistant/core/issues/197793",
+     "https://github.com/home-assistant/core/pull/197888",
+     "https://github.com/home-assistant/core/issues/195219",
+     "https://github.com/home-assistant/core/issues/197174",
+     "https://github.com/home-assistant/core/issues/196977",
+     "https://github.com/home-assistant/core/issues/196889",
+     "https://github.com/home-assistant/core/issues/197654",
+     "https://github.com/home-assistant/core/issues/197422",
+     "https://github.com/home-assistant/core/issues/196979",
+     "https://github.com/home-assistant/core/issues/195377",
+     "https://github.com/home-assistant/core/issues/196222",
+     "https://github.com/home-assistant/core/issues/195379",
+     "https://github.com/home-assistant/core/issues/194573",
+     "https://github.com/home-assistant/core/issues/191107",
+     "https://github.com/home-assistant/core/issues/191672",
+     "https://github.com/home-assistant/core/issues/191111",
+     "https://github.com/home-assistant/core/issues/148648",
+     "https://github.com/home-assistant/core/issues/102994",
+     "https://github.com/home-assistant/core/issues/102847",
+     "https://github.com/home-assistant/core/issues/61220",
+     "https://github.com/home-assistant/core/issues/61755"
+    ]
+   }
+  },
+  {
+   "naam": "HyperHDR-integratie",
+   "categorie": "huis",
+   "licentie": "MIT",
+   "link": "https://github.com/Shaffer-Softworks/hyperhdr-ha",
+   "steun": [],
+   "bijdragen": {
+    "aantal": 4,
+    "meldingen": 2,
+    "prs": 2,
+    "zoeklink_prs": "https://github.com/Shaffer-Softworks/hyperhdr-ha/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 3,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/Shaffer-Softworks/hyperhdr-ha/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": [
+     "https://github.com/Shaffer-Softworks/hyperhdr-ha/pull/144",
+     "https://github.com/Shaffer-Softworks/hyperhdr-ha/issues/133",
+     "https://github.com/Shaffer-Softworks/hyperhdr-ha/issues/132",
+     "https://github.com/Shaffer-Softworks/hyperhdr-ha/pull/130"
+    ]
+   }
+  },
+  {
+   "naam": "KNMI",
+   "categorie": "huis",
+   "licentie": "MIT",
+   "link": "https://github.com/golles/ha-knmi",
+   "steun": [
+    {
+     "label": "Buy Me a Coffee",
+     "url": "https://buymeacoffee.com/golles"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/golles/ha-knmi/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/golles/ha-knmi/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "matterjs-server",
+   "categorie": "huis",
+   "licentie": "Apache-2.0",
+   "link": "https://github.com/matter-js/matterjs-server",
+   "steun": [],
+   "bijdragen": {
+    "aantal": 1,
+    "meldingen": 1,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/matter-js/matterjs-server/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/matter-js/matterjs-server/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": [
+     "https://github.com/matter-js/matterjs-server/issues/1335"
+    ]
+   }
+  },
+  {
+   "naam": "Moonraker-integratie",
+   "categorie": "huis",
+   "licentie": "MIT",
+   "link": "https://github.com/marcolivierarsenault/moonraker-home-assistant",
+   "steun": [],
+   "bijdragen": {
+    "aantal": 5,
+    "meldingen": 4,
+    "prs": 1,
+    "zoeklink_prs": "https://github.com/marcolivierarsenault/moonraker-home-assistant/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 4,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/marcolivierarsenault/moonraker-home-assistant/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": [
+     "https://github.com/marcolivierarsenault/moonraker-home-assistant/issues/877",
+     "https://github.com/marcolivierarsenault/moonraker-home-assistant/issues/876",
+     "https://github.com/marcolivierarsenault/moonraker-home-assistant/pull/875",
+     "https://github.com/marcolivierarsenault/moonraker-home-assistant/issues/869",
+     "https://github.com/marcolivierarsenault/moonraker-home-assistant/issues/841"
+    ]
+   }
+  },
+  {
+   "naam": "Mosquitto",
+   "categorie": "huis",
+   "licentie": "EPL-2.0 / EDL-1.0",
+   "link": "https://github.com/eclipse-mosquitto/mosquitto",
+   "steun": [],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/eclipse-mosquitto/mosquitto/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/eclipse-mosquitto/mosquitto/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "Music Assistant",
+   "categorie": "huis",
+   "licentie": "Apache-2.0",
+   "link": "https://github.com/music-assistant/server",
+   "steun": [
+    {
+     "label": "Open Home Foundation",
+     "url": "https://www.openhomefoundation.org"
+    },
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/music-assistant"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/music-assistant/server/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/music-assistant/server/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "Neerslag",
+   "categorie": "huis",
+   "licentie": "geen licentiebestand",
+   "link": "https://github.com/aex351/home-assistant-neerslag-app",
+   "steun": [],
+   "bijdragen": {
+    "aantal": 2,
+    "meldingen": 1,
+    "prs": 1,
+    "zoeklink_prs": "https://github.com/aex351/home-assistant-neerslag-app/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/aex351/home-assistant-neerslag-app/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": [
+     "https://github.com/aex351/home-assistant-neerslag-app/pull/103",
+     "https://github.com/aex351/home-assistant-neerslag-app/issues/102"
+    ]
+   }
+  },
+  {
+   "naam": "Niimbot",
+   "categorie": "huis",
+   "licentie": "MIT",
+   "link": "https://github.com/eigger/hass-niimbot",
+   "steun": [
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/eigger"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 4,
+    "meldingen": 3,
+    "prs": 1,
+    "zoeklink_prs": "https://github.com/eigger/hass-niimbot/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 4,
+    "bedankt": 1,
+    "zoeklink": "https://github.com/eigger/hass-niimbot/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": [
+     "https://github.com/eigger/hass-niimbot/pull/195",
+     "https://github.com/eigger/hass-niimbot/issues/194",
+     "https://github.com/eigger/hass-niimbot/issues/193",
+     "https://github.com/eigger/hass-niimbot/issues/179"
+    ]
+   }
+  },
+  {
+   "naam": "NL Weather",
+   "categorie": "huis",
+   "licentie": "Apache-2.0",
+   "link": "https://github.com/PaulVanSchayck/ha-nl-weather",
+   "steun": [],
+   "bijdragen": {
+    "aantal": 1,
+    "meldingen": 1,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/PaulVanSchayck/ha-nl-weather/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/PaulVanSchayck/ha-nl-weather/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": [
+     "https://github.com/PaulVanSchayck/ha-nl-weather/issues/239"
+    ]
+   }
+  },
+  {
+   "naam": "OpenPlantbook",
+   "categorie": "huis",
+   "licentie": "GPL-3.0",
+   "link": "https://github.com/Olen/home-assistant-openplantbook",
+   "steun": [],
+   "bijdragen": {
+    "aantal": 1,
+    "meldingen": 0,
+    "prs": 1,
+    "zoeklink_prs": "https://github.com/Olen/home-assistant-openplantbook/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 1,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/Olen/home-assistant-openplantbook/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": [
+     "https://github.com/Olen/home-assistant-openplantbook/pull/134"
+    ]
+   }
+  },
+  {
+   "naam": "P2000",
+   "categorie": "huis",
+   "licentie": "MIT",
+   "link": "https://github.com/cyberjunky/home-assistant-p2000",
+   "steun": [
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/cyberjunky"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 3,
+    "meldingen": 2,
+    "prs": 1,
+    "zoeklink_prs": "https://github.com/cyberjunky/home-assistant-p2000/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 1,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/cyberjunky/home-assistant-p2000/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": [
+     "https://github.com/cyberjunky/home-assistant-p2000/issues/114",
+     "https://github.com/cyberjunky/home-assistant-p2000/pull/111",
+     "https://github.com/cyberjunky/home-assistant-p2000/issues/109"
+    ]
+   }
+  },
+  {
+   "naam": "Plant",
+   "categorie": "huis",
+   "licentie": "GPL-3.0",
+   "link": "https://github.com/Olen/homeassistant-plant",
+   "steun": [],
+   "bijdragen": {
+    "aantal": 1,
+    "meldingen": 1,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/Olen/homeassistant-plant/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 1,
+    "bedankt": 1,
+    "zoeklink": "https://github.com/Olen/homeassistant-plant/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": [
+     "https://github.com/Olen/homeassistant-plant/issues/664"
+    ]
+   }
+  },
+  {
+   "naam": "PowerCalc",
+   "categorie": "huis",
+   "licentie": "MIT",
+   "link": "https://github.com/bramstroker/homeassistant-powercalc",
+   "steun": [
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/bramstroker"
+    },
+    {
+     "label": "Buy Me a Coffee",
+     "url": "https://buymeacoffee.com/bramski"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 4,
+    "meldingen": 3,
+    "prs": 1,
+    "zoeklink_prs": "https://github.com/bramstroker/homeassistant-powercalc/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 3,
+    "bedankt": 1,
+    "zoeklink": "https://github.com/bramstroker/homeassistant-powercalc/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": [
+     "https://github.com/bramstroker/homeassistant-powercalc/pull/5314",
+     "https://github.com/bramstroker/homeassistant-powercalc/issues/5310",
+     "https://github.com/bramstroker/homeassistant-powercalc/issues/5131",
+     "https://github.com/bramstroker/homeassistant-powercalc/issues/2322"
+    ]
+   }
+  },
+  {
+   "naam": "Spook",
+   "categorie": "huis",
+   "licentie": "MIT",
+   "link": "https://github.com/frenck/spook",
+   "steun": [
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/frenck"
+    },
+    {
+     "label": "Patreon",
+     "url": "https://patreon.com/frenck"
+    },
+    {
+     "label": "frenck.dev",
+     "url": "https://frenck.dev/donate/"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 3,
+    "meldingen": 3,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/frenck/spook/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 2,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/frenck/spook/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": [
+     "https://github.com/frenck/spook/issues/3310",
+     "https://github.com/frenck/spook/issues/2916",
+     "https://github.com/frenck/spook/issues/2122"
+    ]
+   }
+  },
+  {
+   "naam": "Spoolman-integratie",
+   "categorie": "huis",
+   "licentie": "MIT",
+   "link": "https://github.com/Disane87/spoolman-homeassistant",
+   "steun": [
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/Disane87"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 6,
+    "meldingen": 3,
+    "prs": 3,
+    "zoeklink_prs": "https://github.com/Disane87/spoolman-homeassistant/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 6,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/Disane87/spoolman-homeassistant/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": [
+     "https://github.com/Disane87/spoolman-homeassistant/pull/931",
+     "https://github.com/Disane87/spoolman-homeassistant/issues/930",
+     "https://github.com/Disane87/spoolman-homeassistant/pull/926",
+     "https://github.com/Disane87/spoolman-homeassistant/pull/925",
+     "https://github.com/Disane87/spoolman-homeassistant/issues/923",
+     "https://github.com/Disane87/spoolman-homeassistant/issues/912"
+    ]
+   }
+  },
+  {
+   "naam": "Zigbee2MQTT",
+   "categorie": "huis",
+   "licentie": "GPL-3.0",
+   "link": "https://github.com/Koenkk/zigbee2mqtt",
+   "steun": [
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/Koenkk"
+    },
+    {
+     "label": "PayPal",
+     "url": "https://www.paypal.me/koenkk"
+    },
+    {
+     "label": "Buy Me a Coffee",
+     "url": "https://www.buymeacoffee.com/koenkk"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 6,
+    "meldingen": 6,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/Koenkk/zigbee2mqtt/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 4,
+    "bedankt": 2,
+    "zoeklink": "https://github.com/Koenkk/zigbee2mqtt/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": [
+     "https://github.com/Koenkk/zigbee2mqtt/issues/33973",
+     "https://github.com/Koenkk/zigbee2mqtt/issues/33914",
+     "https://github.com/Koenkk/zigbee2mqtt/issues/33903",
+     "https://github.com/Koenkk/zigbee2mqtt/issues/30400",
+     "https://github.com/Koenkk/zigbee2mqtt/issues/27972",
+     "https://github.com/Koenkk/zigbee2mqtt/issues/10190"
+    ]
+   }
+  },
+  {
+   "naam": "Zonneplan ONE",
+   "categorie": "huis",
+   "licentie": "MIT",
+   "link": "https://github.com/fsaris/home-assistant-zonneplan-one",
+   "steun": [
+    {
+     "label": "PayPal",
+     "url": "https://www.paypal.com/paypalme/franssaris"
+    },
+    {
+     "label": "Buy Me a Coffee",
+     "url": "https://www.buymeacoffee.com/franssaris"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 2,
+    "meldingen": 1,
+    "prs": 1,
+    "zoeklink_prs": "https://github.com/fsaris/home-assistant-zonneplan-one/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 2,
+    "bedankt": 1,
+    "zoeklink": "https://github.com/fsaris/home-assistant-zonneplan-one/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": [
+     "https://github.com/fsaris/home-assistant-zonneplan-one/pull/428",
+     "https://github.com/fsaris/home-assistant-zonneplan-one/issues/408"
+    ]
+   }
+  },
+  {
+   "naam": "card-mod",
+   "categorie": "kaart",
+   "licentie": "MIT",
+   "link": "https://github.com/thomasloven/lovelace-card-mod",
+   "steun": [],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/thomasloven/lovelace-card-mod/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/thomasloven/lovelace-card-mod/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "Mushroom",
+   "categorie": "kaart",
+   "licentie": "Apache-2.0",
+   "link": "https://github.com/piitaya/lovelace-mushroom",
+   "steun": [
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/piitaya"
+    },
+    {
+     "label": "Buy Me a Coffee",
+     "url": "https://buymeacoffee.com/piitaya"
+    },
+    {
+     "label": "PayPal",
+     "url": "https://www.paypal.me/pbottein"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/piitaya/lovelace-mushroom/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/piitaya/lovelace-mushroom/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "Plotly Graph Card",
+   "categorie": "kaart",
+   "licentie": "MIT",
+   "link": "https://github.com/dbuezas/lovelace-plotly-graph-card",
+   "steun": [
+    {
+     "label": "Buy Me a Coffee",
+     "url": "https://buymeacoffee.com/dbuezas"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 1,
+    "meldingen": 1,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/dbuezas/lovelace-plotly-graph-card/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/dbuezas/lovelace-plotly-graph-card/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": [
+     "https://github.com/dbuezas/lovelace-plotly-graph-card/issues/744"
+    ]
+   }
+  },
+  {
+   "naam": "AFC (BoxTurtle)",
+   "categorie": "3d",
+   "licentie": "GPL-3.0",
+   "link": "https://github.com/AFCProject/AFC-Klipper-Add-On",
+   "steun": [],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/AFCProject/AFC-Klipper-Add-On/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/AFCProject/AFC-Klipper-Add-On/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "Crowsnest",
+   "categorie": "3d",
+   "licentie": "GPL-3.0",
+   "link": "https://github.com/mainsail-crew/crowsnest",
+   "steun": [
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/mainsail-crew"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/mainsail-crew/crowsnest/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/mainsail-crew/crowsnest/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "Fluidd",
+   "categorie": "3d",
+   "licentie": "GPL-3.0",
+   "link": "https://github.com/fluidd-core/fluidd",
+   "steun": [
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/fluidd-core"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/fluidd-core/fluidd/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/fluidd-core/fluidd/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "HelixScreen",
+   "categorie": "3d",
+   "licentie": "GPL-3.0",
+   "link": "https://github.com/prestonbrown/helixscreen",
+   "steun": [],
+   "bijdragen": {
+    "aantal": 1,
+    "meldingen": 0,
+    "prs": 1,
+    "zoeklink_prs": "https://github.com/prestonbrown/helixscreen/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 1,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/prestonbrown/helixscreen/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": [
+     "https://github.com/prestonbrown/helixscreen/pull/2317"
+    ]
+   }
+  },
+  {
+   "naam": "Klipper",
+   "categorie": "3d",
+   "licentie": "GPL-3.0",
+   "link": "https://github.com/Klipper3d/klipper",
+   "steun": [
+    {
+     "label": "Ko-fi",
+     "url": "https://ko-fi.com/koconnor"
+    },
+    {
+     "label": "klipper3d.org",
+     "url": "https://www.klipper3d.org/Sponsors.html#klipper-developers"
+    },
+    {
+     "label": "klipper3d.org",
+     "url": "https://www.klipper3d.org/Sponsors.html"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/Klipper3d/klipper/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/Klipper3d/klipper/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "KlipperScreen",
+   "categorie": "3d",
+   "licentie": "AGPL-3.0",
+   "link": "https://github.com/KlipperScreen/KlipperScreen",
+   "steun": [
+    {
+     "label": "Ko-fi",
+     "url": "https://ko-fi.com/alfrix"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/KlipperScreen/KlipperScreen/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/KlipperScreen/KlipperScreen/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "Moonraker",
+   "categorie": "3d",
+   "licentie": "GPL-3.0",
+   "link": "https://github.com/Arksine/moonraker",
+   "steun": [
+    {
+     "label": "Ko-fi",
+     "url": "https://ko-fi.com/arksine"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 1,
+    "meldingen": 1,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/Arksine/moonraker/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/Arksine/moonraker/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": [
+     "https://github.com/Arksine/moonraker/issues/1140"
+    ]
+   }
+  },
+  {
+   "naam": "Obico",
+   "categorie": "3d",
+   "licentie": "AGPL-3.0",
+   "link": "https://github.com/TheSpaghettiDetective/obico-server",
+   "steun": [
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/TheSpaghettiDetective"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/TheSpaghettiDetective/obico-server/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/TheSpaghettiDetective/obico-server/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "OrcaSlicer",
+   "categorie": "3d",
+   "licentie": "AGPL-3.0",
+   "link": "https://github.com/OrcaSlicer/OrcaSlicer",
+   "steun": [
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/SoftFever"
+    },
+    {
+     "label": "Ko-fi",
+     "url": "https://ko-fi.com/SoftFever"
+    },
+    {
+     "label": "PayPal",
+     "url": "https://paypal.me/softfever3d"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/OrcaSlicer/OrcaSlicer/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/OrcaSlicer/OrcaSlicer/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "Spoolman",
+   "categorie": "3d",
+   "licentie": "MIT",
+   "link": "https://github.com/Donkie/Spoolman",
+   "steun": [
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/Donkie"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 2,
+    "meldingen": 1,
+    "prs": 1,
+    "zoeklink_prs": "https://github.com/Donkie/Spoolman/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/Donkie/Spoolman/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": [
+     "https://github.com/Donkie/Spoolman/issues/1357",
+     "https://github.com/Donkie/Spoolman/pull/1354"
+    ]
+   }
+  },
+  {
+   "naam": "DSMR-reader",
+   "categorie": "apps",
+   "licentie": "Other",
+   "link": "https://github.com/dsmrreader/dsmr-reader",
+   "steun": [],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/dsmrreader/dsmr-reader/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/dsmrreader/dsmr-reader/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "Frigate",
+   "categorie": "apps",
+   "licentie": "MIT",
+   "link": "https://github.com/blakeblackshear/frigate",
+   "steun": [
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/blakeblackshear"
+    },
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/NickM-27"
+    },
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/hawkeye217"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/blakeblackshear/frigate/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/blakeblackshear/frigate/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "HyperHDR",
+   "categorie": "apps",
+   "licentie": "MIT",
+   "link": "https://github.com/awawa-dev/HyperHDR",
+   "steun": [
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/awawa-dev"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/awawa-dev/HyperHDR/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/awawa-dev/HyperHDR/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "Immich",
+   "categorie": "apps",
+   "licentie": "AGPL-3.0",
+   "link": "https://github.com/immich-app/immich",
+   "steun": [
+    {
+     "label": "buy.immich.app",
+     "url": "https://buy.immich.app"
+    },
+    {
+     "label": "immich.store",
+     "url": "https://immich.store"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/immich-app/immich/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/immich-app/immich/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "Mealie",
+   "categorie": "apps",
+   "licentie": "AGPL-3.0",
+   "link": "https://github.com/mealie-recipes/mealie",
+   "steun": [
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/hay-kot"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/mealie-recipes/mealie/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/mealie-recipes/mealie/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "MOTIS",
+   "categorie": "apps",
+   "licentie": "MIT",
+   "link": "https://github.com/motis-project/motis",
+   "steun": [],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/motis-project/motis/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/motis-project/motis/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "Ollama",
+   "categorie": "apps",
+   "licentie": "MIT",
+   "link": "https://github.com/ollama/ollama",
+   "steun": [],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/ollama/ollama/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/ollama/ollama/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "OTGW-firmware",
+   "categorie": "apps",
+   "licentie": "GPL-3.0",
+   "link": "https://github.com/rvdbreemen/OTGW-firmware",
+   "steun": [],
+   "bijdragen": {
+    "aantal": 2,
+    "meldingen": 2,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/rvdbreemen/OTGW-firmware/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/rvdbreemen/OTGW-firmware/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": [
+     "https://github.com/rvdbreemen/OTGW-firmware/issues/712",
+     "https://github.com/rvdbreemen/OTGW-firmware/issues/711"
+    ]
+   }
+  },
+  {
+   "naam": "Paperless-ngx",
+   "categorie": "apps",
+   "licentie": "GPL-3.0",
+   "link": "https://github.com/paperless-ngx/paperless-ngx",
+   "steun": [
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/shamoon"
+    },
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/stumpylog"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/paperless-ngx/paperless-ngx/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/paperless-ngx/paperless-ngx/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "Piper",
+   "categorie": "apps",
+   "licentie": "GPL-3.0",
+   "link": "https://github.com/OHF-Voice/piper1-gpl",
+   "steun": [],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/OHF-Voice/piper1-gpl/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/OHF-Voice/piper1-gpl/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "Valhalla",
+   "categorie": "apps",
+   "licentie": "Other",
+   "link": "https://github.com/valhalla/valhalla",
+   "steun": [],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/valhalla/valhalla/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/valhalla/valhalla/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "WLED",
+   "categorie": "apps",
+   "licentie": "EUPL-1.2",
+   "link": "https://github.com/wled/WLED",
+   "steun": [
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/DedeHai"
+    },
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/willmmiles"
+    },
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/netmindz"
+    },
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/softhack007"
+    },
+    {
+     "label": "PayPal",
+     "url": "https://paypal.me/blazoncek"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/wled/WLED/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/wled/WLED/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "Beszel",
+   "categorie": "server",
+   "licentie": "MIT",
+   "link": "https://github.com/henrygd/beszel",
+   "steun": [
+    {
+     "label": "Buy Me a Coffee",
+     "url": "https://buymeacoffee.com/henrygd"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/henrygd/beszel/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/henrygd/beszel/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "changedetection.io",
+   "categorie": "server",
+   "licentie": "Apache-2.0",
+   "link": "https://github.com/dgtlmoon/changedetection.io",
+   "steun": [],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/dgtlmoon/changedetection.io/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/dgtlmoon/changedetection.io/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "Debian",
+   "categorie": "server",
+   "licentie": "DFSG (diverse)",
+   "link": "https://www.debian.org",
+   "steun": [
+    {
+     "label": "debian.org",
+     "url": "https://www.debian.org/donations"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": null,
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": null,
+    "links": []
+   }
+  },
+  {
+   "naam": "Docker Engine (Moby)",
+   "categorie": "server",
+   "licentie": "Apache-2.0",
+   "link": "https://github.com/moby/moby",
+   "steun": [],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/moby/moby/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/moby/moby/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "Dozzle",
+   "categorie": "server",
+   "licentie": "MIT",
+   "link": "https://github.com/amir20/dozzle",
+   "steun": [
+    {
+     "label": "Buy Me a Coffee",
+     "url": "https://buymeacoffee.com/amirraminfar"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/amir20/dozzle/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/amir20/dozzle/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "Glances",
+   "categorie": "server",
+   "licentie": "Other",
+   "link": "https://github.com/nicolargo/glances",
+   "steun": [
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/nicolargo"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 2,
+    "meldingen": 1,
+    "prs": 1,
+    "zoeklink_prs": "https://github.com/nicolargo/glances/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 2,
+    "bedankt": 1,
+    "zoeklink": "https://github.com/nicolargo/glances/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": [
+     "https://github.com/nicolargo/glances/pull/3912",
+     "https://github.com/nicolargo/glances/issues/3863"
+    ]
+   }
+  },
+  {
+   "naam": "Homepage",
+   "categorie": "server",
+   "licentie": "GPL-3.0",
+   "link": "https://github.com/gethomepage/homepage",
+   "steun": [
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/gethomepage"
+    },
+    {
+     "label": "Open Collective",
+     "url": "https://opencollective.com/homepage"
+    },
+    {
+     "label": "Patreon",
+     "url": "https://patreon.com/gethomepage"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/gethomepage/homepage/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/gethomepage/homepage/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "Portainer CE",
+   "categorie": "server",
+   "licentie": "Zlib",
+   "link": "https://github.com/portainer/portainer",
+   "steun": [],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/portainer/portainer/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/portainer/portainer/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "PostgreSQL",
+   "categorie": "server",
+   "licentie": "PostgreSQL",
+   "link": "https://github.com/postgres/postgres",
+   "steun": [],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/postgres/postgres/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/postgres/postgres/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "Proxmox VE",
+   "categorie": "server",
+   "licentie": "AGPL-3.0",
+   "link": "https://www.proxmox.com/en/proxmox-virtual-environment",
+   "steun": [],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": null,
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": null,
+    "links": []
+   }
+  },
+  {
+   "naam": "Uptime Kuma",
+   "categorie": "server",
+   "licentie": "MIT",
+   "link": "https://github.com/louislam/uptime-kuma",
+   "steun": [
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/louislam"
+    },
+    {
+     "label": "Open Collective",
+     "url": "https://opencollective.com/uptime-kuma"
+    }
+   ],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/louislam/uptime-kuma/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/louislam/uptime-kuma/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  },
+  {
+   "naam": "Valkey",
+   "categorie": "server",
+   "licentie": "BSD-3-Clause",
+   "link": "https://github.com/valkey-io/valkey",
+   "steun": [],
+   "bijdragen": {
+    "aantal": 0,
+    "meldingen": 0,
+    "prs": 0,
+    "zoeklink_prs": "https://github.com/valkey-io/valkey/pulls?q=is%3Apr+author%3Athe-cyberspace",
+    "opgelost": 0,
+    "bedankt": 0,
+    "zoeklink": "https://github.com/valkey-io/valkey/issues?q=is%3Aissue+author%3Athe-cyberspace",
+    "links": []
+   }
+  }
+ ],
+ "bijgewerkt": "2026-12-19",
+ "inhoud": "7a3ecab93826"
+}

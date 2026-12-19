@@ -80,6 +80,7 @@ nav:
   - Waarom:
       - Waarom een open API?: waarom.md
       - Goede voorbeelden: goede-voorbeelden.md
+      - Waarom open source: open-source.md
   - Voorstellen:
       - voorstellen/index.md
       - Energie: voorstellen/energie.md
@@ -100,6 +101,7 @@ nav:
   - English:
       - en/index.md
       - Why an open API?: en/why.md
+      - Why open source: en/open-source.md
       - API guidelines: en/guidelines.md
       - Legal context: en/legal.md
       - Citizen kit: en/citizen-kit.md
