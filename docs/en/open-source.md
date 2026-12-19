@@ -63,7 +63,7 @@ The list is updated automatically. It is also available as a
 | [ESPHome](https://github.com/esphome/esphome) | MIT + GPL-3.0 | [Open Home Foundation](https://www.openhomefoundation.org) | – |
 | [Flightradar24-integratie](https://github.com/AlexandrErohin/home-assistant-flightradar24) | MIT | <small>no sponsor page found</small> | [1 report](https://github.com/AlexandrErohin/home-assistant-flightradar24/issues?q=is%3Aissue+author%3Athe-cyberspace) · 1 fixed · 1 thanked |
 | [Frigate-integratie](https://github.com/blakeblackshear/frigate-hass-integration) | MIT | [GitHub Sponsors](https://github.com/sponsors/blakeblackshear) | [2 reports](https://github.com/blakeblackshear/frigate-hass-integration/issues?q=is%3Aissue+author%3Athe-cyberspace) · [1 PR](https://github.com/blakeblackshear/frigate-hass-integration/pulls?q=is%3Apr+author%3Athe-cyberspace) · 3 fixed |
-| [HACS](https://github.com/hacs/integration) | MIT | [GitHub Sponsors](https://github.com/sponsors/ludeeus) | – |
+| [HACS](https://github.com/hacs/integration) | MIT | [GitHub Sponsors @ludeeus](https://github.com/sponsors/ludeeus) | – |
 | [Home Assistant](https://github.com/home-assistant/core) | Apache-2.0 | [Open Home Foundation](https://www.openhomefoundation.org) · [Nabu Casa](https://www.nabucasa.com) | [37 reports](https://github.com/home-assistant/core/issues?q=is%3Aissue+author%3Athe-cyberspace) · [5 PRs](https://github.com/home-assistant/core/pulls?q=is%3Apr+author%3Athe-cyberspace) · 21 fixed · 1 thanked |
 | [HyperHDR-integratie](https://github.com/Shaffer-Softworks/hyperhdr-ha) | MIT | <small>no sponsor page found</small> | [2 reports](https://github.com/Shaffer-Softworks/hyperhdr-ha/issues?q=is%3Aissue+author%3Athe-cyberspace) · [2 PRs](https://github.com/Shaffer-Softworks/hyperhdr-ha/pulls?q=is%3Apr+author%3Athe-cyberspace) · 3 fixed |
 | [KNMI](https://github.com/golles/ha-knmi) | MIT | [Buy Me a Coffee](https://buymeacoffee.com/golles) | – |
@@ -103,25 +103,25 @@ The list is updated automatically. It is also available as a
 | [KlipperScreen](https://github.com/KlipperScreen/KlipperScreen) | AGPL-3.0 | [Ko-fi](https://ko-fi.com/alfrix) | – |
 | [Moonraker](https://github.com/Arksine/moonraker) | GPL-3.0 | [Ko-fi](https://ko-fi.com/arksine) | [1 report](https://github.com/Arksine/moonraker/issues?q=is%3Aissue+author%3Athe-cyberspace) |
 | [Obico](https://github.com/TheSpaghettiDetective/obico-server) | AGPL-3.0 | [GitHub Sponsors](https://github.com/sponsors/TheSpaghettiDetective) | – |
-| [OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) | AGPL-3.0 | [GitHub Sponsors](https://github.com/sponsors/SoftFever) · [Ko-fi](https://ko-fi.com/SoftFever) · [PayPal](https://paypal.me/softfever3d) | – |
+| [OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) | AGPL-3.0 | [GitHub Sponsors @SoftFever](https://github.com/sponsors/SoftFever) · [Ko-fi](https://ko-fi.com/SoftFever) · [PayPal](https://paypal.me/softfever3d) · [GitHub Sponsors](https://github.com/sponsors/OrcaSlicer) | – |
 | [Spoolman](https://github.com/Donkie/Spoolman) | MIT | [GitHub Sponsors](https://github.com/sponsors/Donkie) | [1 report](https://github.com/Donkie/Spoolman/issues?q=is%3Aissue+author%3Athe-cyberspace) · [1 PR](https://github.com/Donkie/Spoolman/pulls?q=is%3Apr+author%3Athe-cyberspace) |
 
 ### Apps and media
 
 | Project | Licence | Support | Contributions |
 |---|---|---|---|
-| [DSMR-reader](https://github.com/dsmrreader/dsmr-reader) | Other | <small>no sponsor page found</small> | – |
-| [Frigate](https://github.com/blakeblackshear/frigate) | MIT | [GitHub Sponsors](https://github.com/sponsors/blakeblackshear) · [GitHub Sponsors](https://github.com/sponsors/NickM-27) · [GitHub Sponsors](https://github.com/sponsors/hawkeye217) | – |
+| [DSMR-reader](https://github.com/dsmrreader/dsmr-reader) | CC-BY-NC-4.0 | <small>no sponsor page found</small> | – |
+| [Frigate](https://github.com/blakeblackshear/frigate) | MIT | [GitHub Sponsors](https://github.com/sponsors/blakeblackshear) · [GitHub Sponsors @NickM-27](https://github.com/sponsors/NickM-27) · [GitHub Sponsors @hawkeye217](https://github.com/sponsors/hawkeye217) | – |
 | [HyperHDR](https://github.com/awawa-dev/HyperHDR) | MIT | [GitHub Sponsors](https://github.com/sponsors/awawa-dev) | – |
 | [Immich](https://github.com/immich-app/immich) | AGPL-3.0 | [buy.immich.app](https://buy.immich.app) · [immich.store](https://immich.store) | – |
-| [Mealie](https://github.com/mealie-recipes/mealie) | AGPL-3.0 | [GitHub Sponsors](https://github.com/sponsors/hay-kot) | – |
+| [Mealie](https://github.com/mealie-recipes/mealie) | AGPL-3.0 | [GitHub Sponsors @hay-kot](https://github.com/sponsors/hay-kot) | – |
 | [MOTIS](https://github.com/motis-project/motis) | MIT | <small>no sponsor page found</small> | – |
 | [Ollama](https://github.com/ollama/ollama) | MIT | <small>no sponsor page found</small> | – |
 | [OTGW-firmware](https://github.com/rvdbreemen/OTGW-firmware) | GPL-3.0 | <small>no sponsor page found</small> | [2 reports](https://github.com/rvdbreemen/OTGW-firmware/issues?q=is%3Aissue+author%3Athe-cyberspace) |
-| [Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | GPL-3.0 | [GitHub Sponsors](https://github.com/sponsors/shamoon) · [GitHub Sponsors](https://github.com/sponsors/stumpylog) | – |
+| [Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | GPL-3.0 | [GitHub Sponsors @shamoon](https://github.com/sponsors/shamoon) · [GitHub Sponsors @stumpylog](https://github.com/sponsors/stumpylog) | – |
 | [Piper](https://github.com/OHF-Voice/piper1-gpl) | GPL-3.0 | <small>no sponsor page found</small> | – |
-| [Valhalla](https://github.com/valhalla/valhalla) | Other | <small>no sponsor page found</small> | – |
-| [WLED](https://github.com/wled/WLED) | EUPL-1.2 | [GitHub Sponsors](https://github.com/sponsors/DedeHai) · [GitHub Sponsors](https://github.com/sponsors/willmmiles) · [GitHub Sponsors](https://github.com/sponsors/netmindz) · [GitHub Sponsors](https://github.com/sponsors/softhack007) · [PayPal](https://paypal.me/blazoncek) | – |
+| [Valhalla](https://github.com/valhalla/valhalla) | MIT | <small>no sponsor page found</small> | – |
+| [WLED](https://github.com/wled/WLED) | EUPL-1.2 | [GitHub Sponsors @DedeHai](https://github.com/sponsors/DedeHai) · [GitHub Sponsors @willmmiles](https://github.com/sponsors/willmmiles) · [GitHub Sponsors @netmindz](https://github.com/sponsors/netmindz) · [GitHub Sponsors @softhack007](https://github.com/sponsors/softhack007) · [PayPal](https://paypal.me/blazoncek) | – |
 
 ### Server and management
 
@@ -132,7 +132,7 @@ The list is updated automatically. It is also available as a
 | [Debian](https://www.debian.org) | DFSG (diverse) | [debian.org](https://www.debian.org/donations) | – |
 | [Docker Engine (Moby)](https://github.com/moby/moby) | Apache-2.0 | <small>no sponsor page found</small> | – |
 | [Dozzle](https://github.com/amir20/dozzle) | MIT | [Buy Me a Coffee](https://buymeacoffee.com/amirraminfar) | – |
-| [Glances](https://github.com/nicolargo/glances) | Other | [GitHub Sponsors](https://github.com/sponsors/nicolargo) | [1 report](https://github.com/nicolargo/glances/issues?q=is%3Aissue+author%3Athe-cyberspace) · [1 PR](https://github.com/nicolargo/glances/pulls?q=is%3Apr+author%3Athe-cyberspace) · 2 fixed · 1 thanked |
+| [Glances](https://github.com/nicolargo/glances) | LGPL-3.0 | [GitHub Sponsors](https://github.com/sponsors/nicolargo) | [1 report](https://github.com/nicolargo/glances/issues?q=is%3Aissue+author%3Athe-cyberspace) · [1 PR](https://github.com/nicolargo/glances/pulls?q=is%3Apr+author%3Athe-cyberspace) · 2 fixed · 1 thanked |
 | [Homepage](https://github.com/gethomepage/homepage) | GPL-3.0 | [GitHub Sponsors](https://github.com/sponsors/gethomepage) · [Open Collective](https://opencollective.com/homepage) · [Patreon](https://patreon.com/gethomepage) | – |
 | [Portainer CE](https://github.com/portainer/portainer) | Zlib | <small>no sponsor page found</small> | – |
 | [PostgreSQL](https://github.com/postgres/postgres) | PostgreSQL | <small>no sponsor page found</small> | – |

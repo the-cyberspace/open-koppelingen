@@ -243,7 +243,7 @@
    "link": "https://github.com/hacs/integration",
    "steun": [
     {
-     "label": "GitHub Sponsors",
+     "label": "GitHub Sponsors @ludeeus",
      "url": "https://github.com/sponsors/ludeeus"
     }
    ],
@@ -998,7 +998,7 @@
    "link": "https://github.com/OrcaSlicer/OrcaSlicer",
    "steun": [
     {
-     "label": "GitHub Sponsors",
+     "label": "GitHub Sponsors @SoftFever",
      "url": "https://github.com/sponsors/SoftFever"
     },
     {
@@ -1008,6 +1008,10 @@
     {
      "label": "PayPal",
      "url": "https://paypal.me/softfever3d"
+    },
+    {
+     "label": "GitHub Sponsors",
+     "url": "https://github.com/sponsors/OrcaSlicer"
     }
    ],
    "bijdragen": {
@@ -1049,7 +1053,7 @@
   {
    "naam": "DSMR-reader",
    "categorie": "apps",
-   "licentie": "Other",
+   "licentie": "CC-BY-NC-4.0",
    "link": "https://github.com/dsmrreader/dsmr-reader",
    "steun": [],
    "bijdragen": {
@@ -1074,11 +1078,11 @@
      "url": "https://github.com/sponsors/blakeblackshear"
     },
     {
-     "label": "GitHub Sponsors",
+     "label": "GitHub Sponsors @NickM-27",
      "url": "https://github.com/sponsors/NickM-27"
     },
     {
-     "label": "GitHub Sponsors",
+     "label": "GitHub Sponsors @hawkeye217",
      "url": "https://github.com/sponsors/hawkeye217"
     }
    ],
@@ -1148,7 +1152,7 @@
    "link": "https://github.com/mealie-recipes/mealie",
    "steun": [
     {
-     "label": "GitHub Sponsors",
+     "label": "GitHub Sponsors @hay-kot",
      "url": "https://github.com/sponsors/hay-kot"
     }
    ],
@@ -1224,11 +1228,11 @@
    "link": "https://github.com/paperless-ngx/paperless-ngx",
    "steun": [
     {
-     "label": "GitHub Sponsors",
+     "label": "GitHub Sponsors @shamoon",
      "url": "https://github.com/sponsors/shamoon"
     },
     {
-     "label": "GitHub Sponsors",
+     "label": "GitHub Sponsors @stumpylog",
      "url": "https://github.com/sponsors/stumpylog"
     }
    ],
@@ -1263,7 +1267,7 @@
   {
    "naam": "Valhalla",
    "categorie": "apps",
-   "licentie": "Other",
+   "licentie": "MIT",
    "link": "https://github.com/valhalla/valhalla",
    "steun": [],
    "bijdragen": {
@@ -1284,19 +1288,19 @@
    "link": "https://github.com/wled/WLED",
    "steun": [
     {
-     "label": "GitHub Sponsors",
+     "label": "GitHub Sponsors @DedeHai",
      "url": "https://github.com/sponsors/DedeHai"
     },
     {
-     "label": "GitHub Sponsors",
+     "label": "GitHub Sponsors @willmmiles",
      "url": "https://github.com/sponsors/willmmiles"
     },
     {
-     "label": "GitHub Sponsors",
+     "label": "GitHub Sponsors @netmindz",
      "url": "https://github.com/sponsors/netmindz"
     },
     {
-     "label": "GitHub Sponsors",
+     "label": "GitHub Sponsors @softhack007",
      "url": "https://github.com/sponsors/softhack007"
     },
     {
@@ -1418,7 +1422,7 @@
   {
    "naam": "Glances",
    "categorie": "server",
-   "licentie": "Other",
+   "licentie": "LGPL-3.0",
    "link": "https://github.com/nicolargo/glances",
    "steun": [
     {
@@ -1566,5 +1570,5 @@
   }
  ],
  "bijgewerkt": "2026-12-19",
- "inhoud": "4e7cd3d24b7c"
+ "inhoud": "7bc018f7321b"
 }
