@@ -17,6 +17,7 @@ loopt, en kunnen we samen opvolgen.
 | Buha (afvalinzamelaar) | Afval | 13-12-2026 | E-mail | Afvalkalender als open data (JSON/iCal) | Verstuurd, wacht op reactie | – |
 | Zonneplan | Energieleverancier | 13-12-2026 | E-mail | Compliment en voorstel: openbare, gedocumenteerde API | Afgewezen (voorlopig) | 15-12-2026: nu geen openbare API; bedankt voor het voorstel |
 | Waterschap Rijn en IJssel | Water | 19-12-2026 | E-mail | Waterstanden en neerslag van eigen meetpunten, beregenings- en onttrekkingsverboden per gebied, werkzaamheden en zwemwater/blauwalg als open data | Verstuurd, wacht op reactie | – |
+| Een gemeente in Gelderland | Gemeente | 19-12-2026 | E-mail | Werkzaamheden en wegafsluitingen, status van meldingen openbare ruimte en bekendmakingen/evenementen als open data | Verstuurd, wacht op reactie | – |
 
 ## Statussen
 
