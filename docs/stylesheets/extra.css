@@ -10,3 +10,8 @@
 .md-copyright {
   color: var(--md-footer-fg-color--light);
 }
+
+/* Tabbladen bovenaan (breed scherm): niet-actieve tabs iets minder doorzichtig, zodat ze ≥ 4,5:1 contrast halen. */
+.md-tabs__link {
+  opacity: 0.85;
+}
