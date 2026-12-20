@@ -18,6 +18,8 @@ loopt, en kunnen we samen opvolgen.
 | Zonneplan | Energieleverancier | 13-12-2026 | E-mail | Compliment en voorstel: openbare, gedocumenteerde API | Afgewezen (voorlopig) | 15-12-2026: nu geen openbare API; bedankt voor het voorstel |
 | Waterschap Rijn en IJssel | Water | 19-12-2026 | E-mail | Waterstanden en neerslag van eigen meetpunten, beregenings- en onttrekkingsverboden per gebied, werkzaamheden en zwemwater/blauwalg als open data | Verstuurd, wacht op reactie | – |
 | Een gemeente in Gelderland | Gemeente | 19-12-2026 | E-mail | Werkzaamheden en wegafsluitingen, status van meldingen openbare ruimte en bekendmakingen/evenementen als open data | Verstuurd, wacht op reactie | – |
+| Een gemeente in Gelderland | Gemeente | 20-12-2026 | E-mail | Aanvulling: open licentie (CC0/CC BY) op de openbare ArcGIS-kaarten en opname in data.overheid.nl; actuele parkeerbezetting via RDW Open Parkeerdata | Verstuurd, wacht op reactie | – |
+| NIPV (Brandweer) | Veiligheid | 20-12-2026 | E-mail | Natuurbrandrisico (fase per veiligheidsregio) als open data (JSON) met open licentie | Verstuurd, wacht op reactie | – |
 
 ## Statussen
 
