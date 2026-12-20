@@ -87,6 +87,9 @@ to the text or the examples. Read [CONTRIBUTING.md](CONTRIBUTING.md) and the
 [Code of Conduct](CODE_OF_CONDUCT.md). Tone: positive, inviting and factual. Issues and pull
 requests are welcome in English or Dutch.
 
+New ideas and extensions are always welcome. Open an
+[improvement issue](https://github.com/the-cyberspace/open-koppelingen/issues/new?template=verbetering.yml) and describe what you would like to see.
+
 ## Support this project
 
 ⭐ If this project is useful to you, please give it a star on GitHub. It helps other people find it,
