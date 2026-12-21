@@ -84,14 +84,15 @@
    "link": "https://github.com/RAR/ha-aqara-fp400",
    "steun": [],
    "bijdragen": {
-    "aantal": 4,
-    "meldingen": 2,
+    "aantal": 5,
+    "meldingen": 3,
     "prs": 2,
     "zoeklink_prs": "https://github.com/RAR/ha-aqara-fp400/pulls?q=is%3Apr+author%3Athe-cyberspace",
-    "opgelost": 4,
-    "bedankt": 1,
+    "opgelost": 5,
+    "bedankt": 2,
     "zoeklink": "https://github.com/RAR/ha-aqara-fp400/issues?q=is%3Aissue+author%3Athe-cyberspace",
     "links": [
+     "https://github.com/RAR/ha-aqara-fp400/issues/37",
      "https://github.com/RAR/ha-aqara-fp400/pull/25",
      "https://github.com/RAR/ha-aqara-fp400/issues/23",
      "https://github.com/RAR/ha-aqara-fp400/issues/16",
@@ -283,7 +284,6 @@
     "zoeklink": "https://github.com/home-assistant/core/issues?q=is%3Aissue+author%3Athe-cyberspace",
     "links": [
      "https://github.com/home-assistant/core/issues/198379",
-     "https://github.com/home-assistant/core/issues/198231",
      "https://github.com/home-assistant/core/issues/198081",
      "https://github.com/home-assistant/core/pull/197909",
      "https://github.com/home-assistant/core/issues/197908",
@@ -301,6 +301,7 @@
      "https://github.com/home-assistant/core/issues/195164",
      "https://github.com/home-assistant/core/issues/195162",
      "https://github.com/home-assistant/core/issues/194037",
+     "https://github.com/home-assistant/core/issues/198231",
      "https://github.com/home-assistant/core/pull/197886",
      "https://github.com/home-assistant/core/issues/197875",
      "https://github.com/home-assistant/core/issues/197793",
@@ -338,8 +339,8 @@
     "meldingen": 2,
     "prs": 2,
     "zoeklink_prs": "https://github.com/Shaffer-Softworks/hyperhdr-ha/pulls?q=is%3Apr+author%3Athe-cyberspace",
-    "opgelost": 3,
-    "bedankt": 0,
+    "opgelost": 4,
+    "bedankt": 1,
     "zoeklink": "https://github.com/Shaffer-Softworks/hyperhdr-ha/issues?q=is%3Aissue+author%3Athe-cyberspace",
     "links": [
      "https://github.com/Shaffer-Softworks/hyperhdr-ha/pull/144",
@@ -397,17 +398,18 @@
    "link": "https://github.com/marcolivierarsenault/moonraker-home-assistant",
    "steun": [],
    "bijdragen": {
-    "aantal": 5,
-    "meldingen": 4,
+    "aantal": 6,
+    "meldingen": 5,
     "prs": 1,
     "zoeklink_prs": "https://github.com/marcolivierarsenault/moonraker-home-assistant/pulls?q=is%3Apr+author%3Athe-cyberspace",
-    "opgelost": 4,
-    "bedankt": 0,
+    "opgelost": 6,
+    "bedankt": 2,
     "zoeklink": "https://github.com/marcolivierarsenault/moonraker-home-assistant/issues?q=is%3Aissue+author%3Athe-cyberspace",
     "links": [
+     "https://github.com/marcolivierarsenault/moonraker-home-assistant/issues/885",
+     "https://github.com/marcolivierarsenault/moonraker-home-assistant/pull/875",
      "https://github.com/marcolivierarsenault/moonraker-home-assistant/issues/877",
      "https://github.com/marcolivierarsenault/moonraker-home-assistant/issues/876",
-     "https://github.com/marcolivierarsenault/moonraker-home-assistant/pull/875",
      "https://github.com/marcolivierarsenault/moonraker-home-assistant/issues/869",
      "https://github.com/marcolivierarsenault/moonraker-home-assistant/issues/841"
     ]
@@ -637,14 +639,15 @@
     }
    ],
    "bijdragen": {
-    "aantal": 3,
-    "meldingen": 3,
+    "aantal": 4,
+    "meldingen": 4,
     "prs": 0,
     "zoeklink_prs": "https://github.com/frenck/spook/pulls?q=is%3Apr+author%3Athe-cyberspace",
-    "opgelost": 2,
+    "opgelost": 3,
     "bedankt": 0,
     "zoeklink": "https://github.com/frenck/spook/issues?q=is%3Aissue+author%3Athe-cyberspace",
     "links": [
+     "https://github.com/frenck/spook/issues/3327",
      "https://github.com/frenck/spook/issues/3310",
      "https://github.com/frenck/spook/issues/2916",
      "https://github.com/frenck/spook/issues/2122"
@@ -805,14 +808,15 @@
     }
    ],
    "bijdragen": {
-    "aantal": 1,
+    "aantal": 2,
     "meldingen": 1,
-    "prs": 0,
+    "prs": 1,
     "zoeklink_prs": "https://github.com/dbuezas/lovelace-plotly-graph-card/pulls?q=is%3Apr+author%3Athe-cyberspace",
     "opgelost": 0,
     "bedankt": 0,
     "zoeklink": "https://github.com/dbuezas/lovelace-plotly-graph-card/issues?q=is%3Aissue+author%3Athe-cyberspace",
     "links": [
+     "https://github.com/dbuezas/lovelace-plotly-graph-card/pull/745",
      "https://github.com/dbuezas/lovelace-plotly-graph-card/issues/744"
     ]
    }
@@ -1569,6 +1573,6 @@
    }
   }
  ],
- "bijgewerkt": "2026-12-19",
- "inhoud": "7bc018f7321b"
+ "bijgewerkt": "2026-12-21",
+ "inhoud": "c83cbb6afe02"
 }
